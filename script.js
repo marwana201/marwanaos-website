@@ -23,4 +23,35 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-year]").forEach(node => {
     node.textContent = new Date().getFullYear();
   });
+
+  // Screenshot lightbox
+  const lightbox = document.querySelector(".lightbox");
+  if (lightbox) {
+    const img = lightbox.querySelector("img");
+    const caption = lightbox.querySelector(".lightbox-caption");
+    const open = (trigger) => {
+      const src = trigger.dataset.full || trigger.querySelector("img")?.currentSrc || trigger.querySelector("img")?.src;
+      const label = trigger.dataset.caption || trigger.querySelector("figcaption")?.textContent || "";
+      if (!src) return;
+      img.src = src;
+      img.alt = label;
+      caption.textContent = label;
+      lightbox.classList.add("open");
+      lightbox.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      lightbox.querySelector("button").focus();
+    };
+    const close = () => {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      img.removeAttribute("src");
+      document.body.style.overflow = "";
+    };
+    document.querySelectorAll("[data-lightbox]").forEach(el => {
+      el.addEventListener("click", () => open(el));
+    });
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox || e.target === img) close(); });
+    lightbox.querySelector("button").addEventListener("click", close);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lightbox.classList.contains("open")) close(); });
+  }
 });

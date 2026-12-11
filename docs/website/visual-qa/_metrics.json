@@ -1,0 +1,688 @@
+{
+ "index.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [
+    "DIV.visual-glow"
+   ],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 6,
+   "smallTargets": 11
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [
+    "DIV.visual-glow"
+   ],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 6,
+   "smallTargets": 11
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 6,
+   "smallTargets": 11
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 6,
+   "smallTargets": 14
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 6,
+   "smallTargets": 16
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 6,
+   "smallTargets": 16
+  }
+ },
+ "product.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [
+    {
+     "src": "desktop.jpg",
+     "alt": "MarwanaOS desktop environment with widgets and taskbar",
+     "ok": false
+    },
+    {
+     "src": "whiteboard.png",
+     "alt": "MarwanaOS Whiteboard with pages and lesson library",
+     "ok": false
+    },
+    {
+     "src": "math-studio.png",
+     "alt": "MarwanaOS Math Studio worksheet editor",
+     "ok": false
+    },
+    {
+     "src": "teacher-workspace.png",
+     "alt": "MarwanaOS Teacher Workspace presets",
+     "ok": false
+    },
+    {
+     "src": "marwanai.png",
+     "alt": "MarwanAI assistant interface in English",
+     "ok": false
+    },
+    {
+     "src": "",
+     "alt": "",
+     "ok": false
+    }
+   ],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 8
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [
+    {
+     "src": "desktop.jpg",
+     "alt": "MarwanaOS desktop environment with widgets and taskbar",
+     "ok": false
+    },
+    {
+     "src": "whiteboard.png",
+     "alt": "MarwanaOS Whiteboard with pages and lesson library",
+     "ok": false
+    },
+    {
+     "src": "math-studio.png",
+     "alt": "MarwanaOS Math Studio worksheet editor",
+     "ok": false
+    },
+    {
+     "src": "teacher-workspace.png",
+     "alt": "MarwanaOS Teacher Workspace presets",
+     "ok": false
+    },
+    {
+     "src": "marwanai.png",
+     "alt": "MarwanAI assistant interface in English",
+     "ok": false
+    },
+    {
+     "src": "",
+     "alt": "",
+     "ok": false
+    }
+   ],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 8
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [
+    {
+     "src": "desktop.jpg",
+     "alt": "MarwanaOS desktop environment with widgets and taskbar",
+     "ok": false
+    },
+    {
+     "src": "whiteboard.png",
+     "alt": "MarwanaOS Whiteboard with pages and lesson library",
+     "ok": false
+    },
+    {
+     "src": "math-studio.png",
+     "alt": "MarwanaOS Math Studio worksheet editor",
+     "ok": false
+    },
+    {
+     "src": "teacher-workspace.png",
+     "alt": "MarwanaOS Teacher Workspace presets",
+     "ok": false
+    },
+    {
+     "src": "marwanai.png",
+     "alt": "MarwanAI assistant interface in English",
+     "ok": false
+    },
+    {
+     "src": "",
+     "alt": "",
+     "ok": false
+    }
+   ],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 8
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [
+    {
+     "src": "desktop.jpg",
+     "alt": "MarwanaOS desktop environment with widgets and taskbar",
+     "ok": false
+    },
+    {
+     "src": "whiteboard.png",
+     "alt": "MarwanaOS Whiteboard with pages and lesson library",
+     "ok": false
+    },
+    {
+     "src": "math-studio.png",
+     "alt": "MarwanaOS Math Studio worksheet editor",
+     "ok": false
+    },
+    {
+     "src": "teacher-workspace.png",
+     "alt": "MarwanaOS Teacher Workspace presets",
+     "ok": false
+    },
+    {
+     "src": "marwanai.png",
+     "alt": "MarwanAI assistant interface in English",
+     "ok": false
+    },
+    {
+     "src": "",
+     "alt": "",
+     "ok": false
+    }
+   ],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 13
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [
+    {
+     "src": "desktop.jpg",
+     "alt": "MarwanaOS desktop environment with widgets and taskbar",
+     "ok": false
+    },
+    {
+     "src": "whiteboard.png",
+     "alt": "MarwanaOS Whiteboard with pages and lesson library",
+     "ok": false
+    },
+    {
+     "src": "math-studio.png",
+     "alt": "MarwanaOS Math Studio worksheet editor",
+     "ok": false
+    },
+    {
+     "src": "teacher-workspace.png",
+     "alt": "MarwanaOS Teacher Workspace presets",
+     "ok": false
+    },
+    {
+     "src": "marwanai.png",
+     "alt": "MarwanAI assistant interface in English",
+     "ok": false
+    },
+    {
+     "src": "",
+     "alt": "",
+     "ok": false
+    }
+   ],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 13
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [
+    {
+     "src": "desktop.jpg",
+     "alt": "MarwanaOS desktop environment with widgets and taskbar",
+     "ok": false
+    },
+    {
+     "src": "whiteboard.png",
+     "alt": "MarwanaOS Whiteboard with pages and lesson library",
+     "ok": false
+    },
+    {
+     "src": "math-studio.png",
+     "alt": "MarwanaOS Math Studio worksheet editor",
+     "ok": false
+    },
+    {
+     "src": "teacher-workspace.png",
+     "alt": "MarwanaOS Teacher Workspace presets",
+     "ok": false
+    },
+    {
+     "src": "marwanai.png",
+     "alt": "MarwanAI assistant interface in English",
+     "ok": false
+    },
+    {
+     "src": "",
+     "alt": "",
+     "ok": false
+    }
+   ],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 13
+  }
+ },
+ "educators.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 1,
+   "smallTargets": 8
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 1,
+   "smallTargets": 8
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 1,
+   "smallTargets": 8
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 1,
+   "smallTargets": 13
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 1,
+   "smallTargets": 13
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 1,
+   "smallTargets": 13
+  }
+ },
+ "community.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 12
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 12
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 12
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 17
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 17
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 17
+  }
+ },
+ "download.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 13
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 11
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 12
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 18
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 18
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 3,
+   "smallTargets": 18
+  }
+ },
+ "getting-started.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 15
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 15
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 15
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 20
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 20
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 20
+  }
+ },
+ "privacy.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 8
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 8
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 8
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 13
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 13
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 0,
+   "smallTargets": 13
+  }
+ },
+ "404.html": {
+  "m360": {
+   "overX": false,
+   "scrollW": 360,
+   "clientW": 360,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 6
+  },
+  "m390": {
+   "overX": false,
+   "scrollW": 390,
+   "clientW": 390,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 6
+  },
+  "m430": {
+   "overX": false,
+   "scrollW": 430,
+   "clientW": 430,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 6
+  },
+  "t768": {
+   "overX": false,
+   "scrollW": 768,
+   "clientW": 768,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 6
+  },
+  "l1366": {
+   "overX": false,
+   "scrollW": 1366,
+   "clientW": 1366,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 6
+  },
+  "d1920": {
+   "overX": false,
+   "scrollW": 1920,
+   "clientW": 1920,
+   "wideEls": [],
+   "imgs": [],
+   "h1": 1,
+   "btnCount": 2,
+   "smallTargets": 6
+  }
+ }
+}
