@@ -38,14 +38,14 @@ document.addEventListener("DOMContentLoaded", () => {
       caption.textContent = label;
       lightbox.classList.add("open");
       lightbox.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
+      document.body.classList.add("no-scroll");
       lightbox.querySelector("button").focus();
     };
     const close = () => {
       lightbox.classList.remove("open");
       lightbox.setAttribute("aria-hidden", "true");
       img.removeAttribute("src");
-      document.body.style.overflow = "";
+      document.body.classList.remove("no-scroll");
     };
     document.querySelectorAll("[data-lightbox]").forEach(el => {
       el.addEventListener("click", () => open(el));
