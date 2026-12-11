@@ -1,6 +1,93 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Getting started with MarwanaOS: install, first launch, tour of the tools, language settings, updates and troubleshooting."><meta property="og:title" content="Getting started | MarwanaOS"><meta property="og:description" content="Install MarwanaOS and learn the tools: Whiteboard, Math Studio, MarwanAI, Teacher Workspace and more."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta property="og:site_name" content="MarwanaOS"><meta property="og:url" content="https://marwanaos-website.pages.dev/getting-started"><meta property="og:image" content="https://marwanaos-website.pages.dev/assets/og-image.png"><link rel="canonical" href="https://marwanaos-website.pages.dev/getting-started"><title>Getting started | MarwanaOS</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MarwanaOS</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav id="primary-nav" class="primary-nav"><a href="index.html#platform">Platform</a><a href="educators.html">For educators</a><a href="index.html#principles">Our approach</a><a href="community.html">Community</a><a href="download.html">Download</a><a class="nav-cta" href="https://github.com/marwana201/MarwanaOS" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Getting started with MarwanaOS: install, first launch, tour of the tools, language settings, updates and troubleshooting."><meta property="og:title" content="Getting started with MarwanaOS"><meta property="og:description" content="Install MarwanaOS and learn the tools: Whiteboard, Math Studio, MarwanAI, Teacher Workspace and more."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta property="og:site_name" content="MarwanaOS"><meta property="og:url" content="https://marwanaos-website.pages.dev/getting-started"><meta property="og:image" content="https://marwanaos-website.pages.dev/assets/og-image.png"><link rel="canonical" href="https://marwanaos-website.pages.dev/getting-started"><title>Getting started with MarwanaOS — Install &amp; tour</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>  <meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MarwanaOS — mathematics teaching environment">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:title" content="Getting started with MarwanaOS">
+<meta name="twitter:description" content="Getting started with MarwanaOS: install, first launch, tour of the tools, language settings, updates and troubleshooting.">
+<meta name="twitter:image" content="https://marwanaos-website.pages.dev/assets/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MarwanaOS",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "EducationalApplication",
+      "description": "A local-first desktop teaching environment for mathematics educators: interactive whiteboard, math studio, lesson tools and AI assistance.",
+      "url": "https://marwanaos-website.pages.dev/",
+      "downloadUrl": "https://marwanaos-website.pages.dev/download",
+      "softwareVersion": "1.0.0-beta.5",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://marwanaos-website.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Getting started",
+          "item": "https://marwanaos-website.pages.dev/getting-started"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Windows SmartScreen blocks the installer",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Expected for a beta build. Click More info, then Run anyway — but only if you downloaded from the official GitHub release. You can verify the file with the SHA-256 checksum on the download page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MarwanaOS won't start",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make sure you have the Windows x64 build. If a previous instance is still running, MarwanaOS enforces single-instance — close the existing window first. Check %LOCALAPPDATA%\\MarwanaOS\\logs for details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI features are unavailable",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Local AI requires a compatible local model (Ollama) configured in Settings → AI. Cloud providers are off by default and need explicit opt-in plus an internet connection. MarwanaOS works fully without AI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Connected shows a preview notice",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's expected: the Connect backend is not publicly hosted yet. All local features — whiteboard, studio, workspace — work independently of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A setting or file seems broken",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MarwanaOS keeps crash-safe configuration recovery. If needed, you can reset settings from the Settings app; your documents in the whiteboards folder are stored separately under %LOCALAPPDATA%\\MarwanaOS."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MarwanaOS</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="index.html#platform">Platform</a><a href="educators.html">For educators</a><a href="index.html#principles">Our approach</a><a href="community.html">Community</a><a href="download.html">Download</a><a class="nav-cta" href="https://github.com/marwana201/MarwanaOS" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></div></header>
 <main id="main"><section class="page-hero"><div class="container narrow"><span class="eyebrow">GETTING STARTED</span><h1>From download to<br><span class="gradient-text">first lesson.</span></h1><p class="hero-lead">A practical walkthrough: install MarwanaOS, find your way around the desktop and learn what every tool does.</p></div></section>
 <section class="section"><div class="container narrow">
 <h2>1 · Download and install</h2>
@@ -27,18 +114,18 @@
 <p>MarwanaOS ships with English and Dutch localization. Open <b>Settings</b> from the start menu to switch language, change appearance (light/dark), adjust motion preferences and reconfigure hotkeys.</p>
 </div></section>
 <section class="section section-alt"><div class="container narrow">
-<h2>4 · Meet the tools</h2>
+<h2>4 · Meet the tools</h2><p class="micro-note" style="margin-top:-10px">Tags show availability: <b>beta</b> = in the current public beta, <b>preview</b> = in the newest internal preview build, <b>in development</b> = not yet generally available.</p>
 <div class="tool-grid">
-<article class="tool-card"><h3>Digital Whiteboard</h3><p>The teaching canvas: pages, zoom and pan, object selection with magnetic alignment, rich text and MathLive formula editing. Lesson mode presents your board fullscreen; documents persist across restarts.</p></article>
-<article class="tool-card"><h3>Math Studio</h3><p>Structured worksheets with LaTeX segments, step-by-step equation solving (linear, quadratic, inequalities), undo/redo, autosave and PDF export.</p></article>
-<article class="tool-card"><h3>MarwanAI</h3><p>AI assistance for mathematical and teaching tasks. Local AI via Ollama is the primary direction; optional cloud providers exist but are disabled by default and require explicit consent.</p></article>
-<article class="tool-card"><h3>Teacher Workspace</h3><p>One hub for teaching: presets, a lesson controller with context-aware recommendations, lesson planner, classroom timer and classroom mode.</p></article>
-<article class="tool-card"><h3>Teaching Library</h3><p>Organized teaching materials with categories, favorites, metadata and notes.</p></article>
-<article class="tool-card"><h3>Lesson Planner</h3><p>Plan lessons with objectives, timed phases and per-lesson notes.</p></article>
-<article class="tool-card"><h3>Math animations &amp; toolbox</h3><p>Interactive mathematical animations and a toolbox of classroom utilities.</p></article>
-<article class="tool-card"><h3>Display Guard</h3><p>Presentation and privacy protection while sharing your screen — e.g. laptop-display-only modes and screen safeguards.</p></article>
-<article class="tool-card"><h3>Connected <small>(preview)</small></h3><p>Accounts, workspaces, chat and sharing. The Connect backend is <b>not publicly hosted yet</b> — Connected shows a preview notice and all local tools keep working without it.</p></article>
-<article class="tool-card"><h3>Utilities</h3><p>Calculator, notes, file manager, calendar, system monitor, task manager, terminal and classroom timer round out the environment.</p></article>
+<article class="tool-card"><h3>Digital Whiteboard <small>(beta)</small></h3><p>The teaching canvas: pages, zoom and pan, object selection with magnetic alignment, rich text and MathLive formula editing. Lesson mode presents your board fullscreen; documents persist across restarts.</p></article>
+<article class="tool-card"><h3>Math Studio <small>(beta)</small></h3><p>Structured worksheets with LaTeX segments, step-by-step equation solving (linear, quadratic, inequalities), undo/redo, autosave and PDF export.</p></article>
+<article class="tool-card"><h3>MarwanAI <small>(in development)</small></h3><p>AI assistance for mathematical and teaching tasks. Local AI via Ollama is the primary direction; optional cloud providers exist but are disabled by default and require explicit consent.</p></article>
+<article class="tool-card"><h3>Teacher Workspace <small>(beta)</small></h3><p>One hub for teaching: presets, a lesson controller with context-aware recommendations, lesson planner, classroom timer and classroom mode.</p></article>
+<article class="tool-card"><h3>Teaching Library <small>(beta)</small></h3><p>Organized teaching materials with categories, favorites, metadata and notes.</p></article>
+<article class="tool-card"><h3>Lesson Planner <small>(beta)</small></h3><p>Plan lessons with objectives, timed phases and per-lesson notes.</p></article>
+<article class="tool-card"><h3>Math animations &amp; toolbox <small>(preview)</small></h3><p>Interactive mathematical animations and a toolbox of classroom utilities.</p></article>
+<article class="tool-card"><h3>Display Guard <small>(beta)</small></h3><p>Presentation and privacy protection while sharing your screen — e.g. laptop-display-only modes and screen safeguards.</p></article>
+<article class="tool-card"><h3>Connected <small>(in development)</small></h3><p>Accounts, workspaces, chat and sharing. The Connect backend is <b>not publicly hosted yet</b> — Connected shows a preview notice and all local tools keep working without it.</p></article>
+<article class="tool-card"><h3>MARWANA CHAT <small>(in development)</small></h3><p>AI-assisted chat for lesson workflows — under active development and not yet generally available.</p></article><article class="tool-card"><h3>Utilities <small>(beta)</small></h3><p>Calculator, notes, file manager, calendar, system monitor, task manager, terminal and classroom timer round out the environment.</p></article>
 </div>
 </div></section>
 <section class="section"><div class="container narrow">
