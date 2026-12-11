@@ -209,3 +209,9 @@
 .eco-card p{font-size:12px;color:var(--muted);margin:0}
 @media(max-width:850px){.eco-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.eco-grid{grid-template-columns:1fr}}
+.eco-heading h2{font:800 clamp(24px,3vw,34px)/1.2 Manrope;letter-spacing:-1.2px;margin:10px 0 6px}
+.eco-heading .section-lead{max-width:640px}
+.micro-note--center{text-align:center;margin-top:26px}
+.callout .hero-actions{margin-top:18px}
+.micro-note--tight{margin-top:-10px}
+body.no-scroll{overflow:hidden}
