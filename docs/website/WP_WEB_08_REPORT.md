@@ -1,59 +1,59 @@
-# WP-WEB-08 — Rapport (FASE 1 voltooid — OWNER GATE)
+# WP-WEB-08 — Rapport
 
-**Datum:** 2026-12-11 · **Repo:** `marwanaos-website` · **Branch:** `preview/next-01`
+**Datum:** 2026-12-11 · **Repo:** `marwanaos-website` · **Branches:** `preview/next-01` → `main`
 
-## FASE 1 — Owner Visual Review: VOORBEREID ✅
+## FASE 1 — Owner Visual Review: VOLTOOID ✅
 
-- `WP_WEB_08_OWNER_REVIEW.md` — screenshot-overzicht (48 PNG's, 8 pagina's × 6 viewports),
-  checklist, beperkingen, beslisflow.
+- `WP_WEB_08_OWNER_REVIEW.md` — screenshot-overzicht (48 PNG's, 8 pagina's × 6 viewports).
 - **Basale screenreader-check uitgevoerd** (gratis, CDP Accessibility Tree):
-  - 553 AX-nodes op index, **0 unnamed interactive elements** op alle 3 geteste pagina's.
-  - Headings, navigation landmarks, accessible names: correct blootgelegd.
-  - **Fix toegepast:** `aria-label="Main navigation"` ontbrak op 6 pagina's → toegevoegd
-    (kreeg inconsistente landmark-namen in AX-tree). HTML hervalidated: 8/8 OK.
-  - Echte NVDA/Narrator-spreektest: **NOT RUN** — Windows Narrator is gratis
-    (Win+Ctrl+Enter) als je die zelf wilt proberen; documenteer in review.
+  - 553 AX-nodes, **0 unnamed interactive elements**.
+  - **Fix:** `aria-label="Main navigation"` ontbrak op 6 pagina's → toegevoegd; HTML 8/8 OK.
+  - Volledige NVDA/Narrator-spreektest: **NOT RUN** (optioneel, Windows Narrator gratis).
+- **Owner review: GO** — expliciete goedkeuring voor commit/push/merge/deploy.
 
-## FASE 2 — Release Comparison: VOORBEREID, NIET UITGEVOERD ⏸
+## FASE 2 — Gecontroleerde Productiepublicatie: UITGEVOERD ✅
 
-- `WP_WEB_08_RELEASE_CHECK.md` — volledige inventaris.
-- **Kritieke bevinding:** WP-05/06/07-wijzigingen zijn **ongcommitteerd**.
-  Merge zonder commit zou alleen WP-04 (`302cfbb`) meenemen.
-  Vereiste volgorde gedocumenteerd: commit → push preview → merge main → push main
-  → Cloudflare auto-deploy.
-- Productclaims-verificatie: alle claims op site matchen met beta.5-release-notes
-  en GitHub-Releases-state. Geen fake social proof.
+| Stap | Resultaat |
+|---|---|
+| Pre-release validatie | PASS — HTML 8/8, JSON-LD parse-clean |
+| Releasecommit | `2d4db67` op `preview/next-01` (76 bestanden: 8 site-bestanden + `docs/website/`) |
+| Push preview | `302cfbb..2d4db67` → remote hash geverifieerd = `2d4db67` |
+| Merge → main | `--no-ff` merge, **geen conflicts** → merge-commit `6e47907` |
+| Push main | `f66a3a4..6e47907` → `origin/main` |
+| Cloudflare Pages | Auto-deploy van `main` — productie live binnen ~1 min |
 
-## FASE 3 — Search Console: HANDLEIDING KLAAR, OWNER ACTIE VEREIST
+### Productievalidatie (`https://marwanaos-website.pages.dev/`)
 
-- `WP_WEB_08_GOOGLE_SEARCH_CONSOLE_GUIDE.md` — stap-voor-stap,
-  eerlijke treateds (HTML-tag of HTML-bestand aanbevolen; DNS TXT werkt
-  NIET voor `*.pages.dev`-subdomein).
-- `WP_WEB_08_INDEXING_STATUS.md` — eerlijke pre-publicatie status:
-  productie = oude versie; niets geïndexeerd/ontdekt bij Google-index
-  (te nieuw, geen Search Console).
+| Check | Resultaat |
+|---|---|
+| Alle 8 pagina's + 404 | PASS — `/` + 7 routes HTTP 200, `/does-not-exist` → 404 |
+| Canonical redirects | `/product.html` → `/product` (308, Pages-normaal) |
+| JSON-LD | PASS — Organization+WebSite+SoftwareApplication (home), BreadcrumbList (alle subpagina's), FAQPage (download, getting-started), SoftwareApplication (product/download/getting-started) |
+| `aria-label="Main navigation"` | PASS op alle pagina's |
+| beta.5-downloads | PASS — installer + ZIP + SHA256SUMS links correct, newest public release |
+| sitemap.xml | PASS — 7 `<loc>` entries |
+| robots.txt | PASS — Allow + Sitemap-verwijzing |
+| Assets | PASS — styles.css, script.js, og-image.png, screenshots HTTP 200 |
+| Mobile 390px (live spot-check) | PASS — 0px horizontale overflow, nav-toggle werkt |
+| Preview↔productie | Gelijk — zelfde commit `6e47907`/`2d4db67`-inhoud |
 
-## Statussen
+### Statussen
 
 | Onderdeel | Status |
 |---|---|
-| Owner visual review | **OWNER ACTION REQUIRED** — review `visual-qa/` + checklist |
+| Owner visual review | PASS — GO ontvangen |
 | Screenreader (basal) | PASS (AX-tree) — volledige spraaktest NOT RUN |
-| Pre-release controle | PASS — inventaris compleet |
-| Commit WP-05/06/07 | **OWNER ACTION REQUIRED** — toestemming voor commit+push |
-| Merge naar main | BLOCKED — wacht op review + commit-goedkeuring |
-| Cloudflare productie | BLOCKED — wacht op merge |
-| Productievalidatie | NOT RUN — wacht op deploy |
-| Search Console | OWNER ACTION REQUIRED — account + verificatie |
-| Google indexering | NOT TESTED — te vroeg, geen data |
+| Commit + push preview | PASS — `2d4db67` |
+| Merge naar main | PASS — `6e47907`, geen conflicts |
+| Cloudflare productie | PASS — live + gevalideerd |
+| Productievalidatie | PASS — alle checks |
+| Search Console | **OWNER ACTION REQUIRED** — handleiding klaar |
+| Google indexering | NOT TESTED — wacht op Search Console + tijd |
 
-## Volgende OWNER-gates
+## FASE 3 — Search Console: OWNER ACTIE VEREIST ⏸
 
-1. **Nu:** bekijk de 48 screenshots (`docs/website/visual-qa/`) + checklist in
-   `WP_WEB_08_OWNER_REVIEW.md` —zeg "GO" of "WAIT/changes".
-2. **Daarna:** geef toestemming voor commit + push + merge + deploy (ik doe
-   alles in één gecontroleerde flow, of stap voor stap zoals jij wilt).
-3. **Parallel:** stel Search Console in met de handleiding; plak me de
-   verificatiecode als je HTML-tag/method gebruikt → ik implementeer + deploy.
+- `WP_WEB_08_GOOGLE_SEARCH_CONSOLE_GUIDE.md` — stap-voor-stap.
+- Verificatie: HTML-tag of HTML-bestand (DNS TXT werkt niet voor `*.pages.dev`).
+- Zodra de eigenaar verificatie voltooit: tag/bestand toevoegen → commit → deploy.
 
-**STOP NA OWNER GATE. Geen merge/push/deploy zonder expliciete toestemming.**
+**WP-WEB-08 FASE 2 AFGEROND. Productie live. Wacht op Search Console-eigenaaractie.**
