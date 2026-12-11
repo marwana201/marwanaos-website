@@ -2,7 +2,7 @@
 
 **Project:** `marwanaos-website`
 **Datum:** 11 december 2026
-**Status:** ✅ **MOMENT A VOLTOOID** — repository aangemaakt en geverifieerd. Wacht op toestemming moment B (eerste commit).
+**Status:** ✅ A+B voltooid, ⏸ C geblokkeerd op authenticatie — push geweigerd (403), CredentialsManager bevat account `marwana20`, repo toebehoort aan `marwana201`.
 
 ---
 
@@ -54,8 +54,14 @@ Geen bestanden van de MarwanaOS-desktoprepository. Geen bestanden buiten het pro
 | Moment | Inhoud | Status |
 |---|---|---|
 | **A** | Repository aanmaken | ✅ **VOLTOOID** — `marwana201/marwanaos-website` aangemaakt door eigenaar (github.com/new), verified via GitHub API: Public, default branch `main`, size 0 (leeg, geen conflicterende initialisatiebestanden), created 2026-12-11 |
-| B | Eerste commit | ⏸ **WACHT OP TOESTEMMING** |
-| C | Push naar origin/main | Niet gestart |
+| B | Eerste commit | ✅ **VOLTOOID** — commit `f66a3a4f6067e9c9aeb058ac665c260d439304aa` (root-commit), 32 files, +791 regels, auteur `marwana20 <marwana201@outlook.com>`, bericht "Initial MarwanaOS international website". Working tree na commit: schoon. |
+| C | Push naar origin/main | ⏸ **GEPOOGD, GEFAALD** — `git push` → HTTP 403 "Permission to marwana201/marwanaos-website.git denied to marwana20". Oorzaak: Windows Credential Manager (`credential.helper=manager`) levert GitHub-credentials voor account **`marwana20`**, maar de repo is eigendom van **`marwana201`**. Remote `origin` is correct geconfigureerd. Oplossingen: (a) `marwana20` als collaborator toevoegen op de repo, (b) credentials updaten naar `marwana201` (PAT of browser-auth), (c) owner pusht handmatig. |
+
+### Commit-details (moment B)
+- **Hash:** `f66a3a4f6067e9c9aeb058ac665c260d439304aa`
+- **Inhoud:** exact de 32 goedgekeurde websitebestanden — niets anders gecommit
+- **Secrets her-scan voor commit:** 0 hits
+- **Git-status na commit:** clean (0 wijzigingen)
 
 ## 4. Verder verloop (na elke toestemming afzonderlijk)
 
