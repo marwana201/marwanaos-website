@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "locale": "nl",
+    "description": "Nederlandse catalogus. Alle common.*-keys zijn vertaald; pages.*-keys worden in WP-13 gevuld. Ontbrekende keys vallen terug op en.json."
+  },
+  "common": {
+    "skip_to_content": "Direct naar de inhoud",
+    "brand_aria": "MarwanaOS home",
+    "menu_open": "Navigatie openen",
+    "menu_close": "Navigatie sluiten",
+    "language_label": "Taal",
+    "switch_to": {
+      "en": "English",
+      "nl": "Nederlands"
+    },
+    "nav": {
+      "platform": "Platform",
+      "for_educators": "Voor docenten",
+      "our_approach": "Onze aanpak",
+      "community": "Community",
+      "download": "Downloaden",
+      "github": "GitHub ↗"
+    },
+    "footer": {
+      "tagline": "Een lesomgeving gebouwd rond wiskunde.",
+      "status": "Independent project · In ontwikkeling",
+      "product": "Product",
+      "for_educators": "Voor docenten",
+      "community": "Community",
+      "download": "Downloaden",
+      "getting_started": "Aan de slag",
+      "privacy": "Privacy",
+      "contact": "Contact",
+      "github": "GitHub ↗",
+      "copyright": "©"
+    }
+  },
+  "pages": {}
+}
