@@ -229,3 +229,4 @@ body.no-scroll{overflow:hidden}
 .lang-switch-link:hover{color:#285e9a}
 .lang-switch-link.is-current{background:#568DD1;color:#fff}
 @media(max-width:640px){.lang-switch-mount{margin-left:auto}}
+@media(min-width:641px) and (max-width:850px){.nav-wrap{height:auto;min-height:78px;flex-wrap:wrap;padding:12px 0;row-gap:10px}.primary-nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap;row-gap:8px}}
