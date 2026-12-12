@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "locale": "en",
+    "description": "English catalog — source of truth. Every key here MUST exist in nl.json (WP-13 gate: zero missing keys)."
+  },
+  "common": {
+    "skip_to_content": "Skip to content",
+    "brand_aria": "MarwanaOS home",
+    "menu_open": "Open navigation",
+    "menu_close": "Close navigation",
+    "language_label": "Language",
+    "switch_to": {
+      "en": "English",
+      "nl": "Nederlands"
+    },
+    "nav": {
+      "platform": "Platform",
+      "for_educators": "For educators",
+      "our_approach": "Our approach",
+      "community": "Community",
+      "download": "Download",
+      "github": "GitHub ↗"
+    },
+    "footer": {
+      "tagline": "A teaching environment built around mathematics.",
+      "status": "Independent project · In development",
+      "product": "Product",
+      "for_educators": "For educators",
+      "community": "Community",
+      "download": "Download",
+      "getting_started": "Getting started",
+      "privacy": "Privacy",
+      "contact": "Contact",
+      "github": "GitHub ↗",
+      "copyright": "©"
+    }
+  },
+  "pages": {}
+}

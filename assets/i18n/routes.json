@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "description": "Canonical route map for the bilingual site. url = public clean URL; file = source HTML (Cloudflare Pages pretty-URL). A locale directory that does not exist yet is reported as PENDING (WP-13), not an error.",
+    "locales": ["en", "nl"],
+    "defaultLocale": "en",
+    "notes": [
+      "Root '/' currently serves the English pages for backward compatibility. WP-13 adds _redirects: / -> /en/ (301) once locale trees exist.",
+      "404.html stays shared at root level; error pages are not localized.",
+      "Locale pages must set <html lang>, self-canonical, and hreflang en+nl+x-default."
+    ]
+  },
+  "pages": {
+    "home":            {"en": {"url": "/en/",             "file": "en/index.html"},          "nl": {"url": "/nl/",             "file": "nl/index.html"}},
+    "product":         {"en": {"url": "/en/product",      "file": "en/product.html"},       "nl": {"url": "/nl/product",      "file": "nl/product.html"}},
+    "educators":       {"en": {"url": "/en/educators",    "file": "en/educators.html"},     "nl": {"url": "/nl/educators",    "file": "nl/educators.html"}},
+    "community":       {"en": {"url": "/en/community",    "file": "en/community.html"},     "nl": {"url": "/nl/community",    "file": "nl/community.html"}},
+    "download":        {"en": {"url": "/en/download",     "file": "en/download.html"},      "nl": {"url": "/nl/download",     "file": "nl/download.html"}},
+    "getting-started": {"en": {"url": "/en/getting-started","file": "en/getting-started.html"},"nl": {"url": "/nl/getting-started","file": "nl/getting-started.html"}},
+    "privacy":         {"en": {"url": "/en/privacy",      "file": "en/privacy.html"},       "nl": {"url": "/nl/privacy",      "file": "nl/privacy.html"}}
+  }
+}
