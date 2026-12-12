@@ -1,68 +1,51 @@
-# WP-WEBSITE-PREVIEW-01 — Findings
+# WP-WEBSITE-PREVIEW-01 — FINDINGS (v2, 2026-12-12)
 
-Classificatie: **P0** kritisch/veiligheid · **P1** ontbrekende functionaliteit · **P2** kwaliteit/UX · **P3** polish.
+Alle bevindingen freshly geverifieerd tegen
+`preview-next-01.marwanaos-website.pages.dev` @ `bc256c8`.
 
-## P0 — kritisch defect of veiligheidsprobleem
+## P0 — Kritiek
 
-**Geen.** Alle interne links valide, assetsserveren correct (HTTP 200), geen kapotte afbeeldingen,
-geen sideways-overflow op desktop, `_headers` bevat sterke security-headers (CSP, HSTS, X-Frame-Options DENY).
+**Geen.** Geen kapotte links, geen security-problemen, geen
+onveilige claims, downloads werken, CSP strikt.
 
-## P1 — belangrijke functionaliteit ontbreekt of werkt niet
+## P1 — Belangrijk
 
-1. **Productdekking onvolledig.** De website presenteert alleen Math Studio, Whiteboard en MarwanAI.
-   **Connected** (samengestelde samenwerkingsomgeving, auth-gated in de app) en **MARWANA CHAT**
-   (in ontwikkeling) worden nergens genoemd. Ook de **Desktop Shell** zelf (het "besturingssysteem"-aspect:
-   widgets, taskbar, command palette) verdient een eigen statusregel — de site verkoopt "een desktop
-   omgeving" maar toont alleen drie tools. *Geen verzonnen claims nodig: status "In development" volstaat.*
+| # | Bevinding | Status |
+|---|---|---|
+| P1-1 | Site is EN-only in productie; NL-versie bestaat nog niet | **Open → WP-WEB-13** (architectuur klaar in `assets/i18n/`) |
+| P1-2 | Product-screenshots nog niet in site-assets; WP-12A-shortlist (16 EN + 10 NL) wacht op integratie | **Open → WP-WEB-14** |
+| P1-3 | i18n-implementatie (`assets/i18n/`, `tools/`, 2 docs) is **uncommitted** — risico op verlies bij repo-butie | **Open → commit-gate vereist owner-autorisatie** |
 
-2. **Status-taxonomie te grof.** Alle productkaarten dragen alleen "In development". Ondertussen is
-   de download-pagina expliciet "public beta" en shippen Whiteboard/Math Studio in beta.5 als
-   werkende componenten. WP vereist onderscheid **Available / In development / Planned** —
-   een bezoeker kan nu niet zien dat er wél een installeerbare beta bestaat met werkende tools.
-   *Suggestie: "Available in beta" voor shell+whiteboard+mathstudio, "In development" voor AI/chat/connected.*
+## P2 — Merkbare verbetering
 
-## P2 — merkbare kwaliteits- of UX-verbetering
+| # | Bevinding | Status |
+|---|---|---|
+| P2-1 | GitHub Discussions nog niet ingeschakeld (issues-only) | Open — owner-checkbox, free |
+| P2-2 | Screenreader-toegankelijkheid nooit runtime getest | Open — NOT RUN |
+| P2-3 | Search Console-verificatie niet gedaan | Open — owner-actie, free |
+| P2-4 | Verbinding met desktop: website kan (bewust) niet bevestigen dat NL-titelbalk-fixes live zijn in een release — WP-12A-calender-EN etc. lopen als retake-verzoeken | Open — zie `WP_WEB_12B_DESKTOP_RETAKE_REQUEST.md` (nog te schrijven) |
+| P2-5 | `functions/les/[token].js` blijft untracked — geen homepage-impact, wel repo-hygiëne | Open — WP-SHARE scope |
 
-3. **Footer-linkduplicatie op download.html** — Product, Download en Getting started staan twee keer
-   in `.footer-links` (visible inconsistentie t.o.v. andere pagina's).
+## P3 — Polish
 
-4. **SEO onvolledig op social/structured level:**
-   - Geen `og:image:width`/`og:image:height`/`og:image:alt`/`og:locale`.
-   - Geen `twitter:image` (alleen `twitter:card=summary`).
-   - Geen JSON-Ld `SoftwareApplication`/`WebSite` structured data — gemiste kans voor Google
-     rich results (productnaam, platform, prijs=free).
-   - `sitemap.xml` heeft identieke `lastmod` op alle URL's — bijwerken per echte wijzigingsdatum.
+| # | Bevinding |
+|---|---|
+| P3-1 | 404-pagina logt de eigen 404-status als console-error — cosmetisch, geen defect |
+| P3-2 | OG-image is statisch; geen per-pagina OG-varianten |
+| P3-3 | Geen analytics (bewust; Cloudflare Web Analytics is free-optie voor later) |
 
-5. **Preview/productie-drift.** Productie (`marwanaos-website.pages.dev`) serveert een oudere
-   versie: de navigatie daar mist de **Download**-link die op de preview wel staat. Verwacht
-   (preview-branch niet gemerged), maar bij lancering moet de merge expliciet gepland worden.
+## Opgeloste bevindingen t.o.v. v1 (302cfbb)
 
-## P3 — polish en kleine verbeteringen
+- ~~SEO mist JSON-LD/og:locale/twitter:image~~ → **CLOSED** (WP-10)
+- ~~Community-pagina basisstructuur~~ → **CLOSED** (WP-11, live in prod)
+- ~~Productdekking ontoereikend~~ → **CLOSED** (WP-05: status-taxonomie overal)
+- ~~Footer-duplicatie download.html~~ → geverifieerd in WP-07; niet herhaald
 
-6. **HTML-bron is(minified) single-line** voor alle pagina's behalve `index.html` — werkt prima,
-   maar bemoeilijkt reviews en latere onderhouds-WPs. Geen defect; documenteer als conventie of
-   formateer bij een volgende iteratie.
+## Verificatie-methodiek
 
-7. **Community-pagina** is goed (feedback-categorieën, mailto, GitHub issues, ICMI-link), maar
-   noemt de contactmailto alleen in body — footer "Contact" linkt correct. Geen actie nodig;
-   optioneel de mailto-previewtekst verrijken (`?subject=` bestaat al).
-
-8. **Responsive visueel slechts code-geverifieerd** — breakpoints op 850/640/480px +
-   `prefers-reduced-motion` aanwezig, maar multi-viewport screenshots niet gemaakt in deze WP
-   (geen viewport-resize in teststack). Aanbevolen in WP-WEB-07.
-
-## Accountafhankelijke / niet-getesteerd
-
-- **Mobiele/tablet weergave:** CSSPresence PASS, visuele controle NOT RUN.
-- **Cloudflare Pages builds:** alleen live preview + productie geverifieerd, geen deployment-test (verboden).
-- **GitHub repo `marwanaos-website` op GitHub:** niet geverifieerd of de remote gesynchroniseerd is
-  met lokale `preview/next-01` (`git status` schoon, remote niet gecheckt —geen push toegestaan).
-
-## Bewijs
-
-- Preview live: `https://1d7a26ab.marwanaos-website.pages.dev` — download-pagina volledig gerenderd.
-- Productie live: `https://marwanaos-website.pages.dev/` — oudere content (geen Download-nav).
-- GitHub Releases API: `v1.0.0-beta.5` is nieuwste prerelease (2026-12-03); installer+ZIP+SHA256SUMS
-  alle HTTP 200 na redirect.
-- Lokale DOM-checks: title correct, `overflowX=false`, 5/5 screenshots laden, 0 broken external links.
-- Sitemap/robots/_headers: aanwezig en correct.
+- Live fetches (urllib) van alle 7 pagina's + 404 op preview.
+- Playwright/Edge: 4 viewports × 7 pagina's = 28 metingen, 0 overflow,
+  0 console errors (exclusief de verwachte 404-statuslog).
+- HEAD-requests op alle externe/download-URLs.
+- JSON-LD geparseerd en gevalideerd.
+- Content-scan op status-labels, versies, NL-restteksten.

@@ -1,92 +1,63 @@
-# INTERNATIONAL WEBSITE ROADMAP — MarwanaOS
+# INTERNATIONAL WEBSITE ROADMAP — MarwanaOS (v2, 2026-12-12)
 
-Afgeleid van WP-WEBSITE-PREVIEW-01. Alle werkpakketten blijven binnen de website-repository,
-free-tier hosting (Cloudflare Pages + GitHub Releases), geen betaalde diensten.
+Afgeleid van WP-WEBSITE-PREVIEW-01 v2. Huidige state: `preview/next-01` @
+`bc256c8`; productie @ `bef2d98` (WP-WEB-11 live). Alle WPs blijven in de
+website-repo, free-tier (Cloudflare Pages + GitHub Releases), geen
+betaalde diensten.
 
-## Huidige staat (preview/next-01 @ 302cfbb)
+## Statusoverzicht
 
-Volwaardige statische site: 8 pagina's, responsive CSS, lightbox, mobile-nav,
-SEO-basis (sitemap/robots/canonical/OG), geverifieerde beta.5-downloads,
-community/feedback via mailto + GitHub issues. Productie loopt achter preview.
+| WP | Status | Resultaat |
+|---|---|---|
+| WP-WEB-05 Productdekking | ✅ Done | Status-taxonomie Available/In-development/Planned op site |
+| WP-WEB-06 SEO | ✅ Done | titles/descriptions/canonical/OG/twitter/JSON-LD/sitemap/robots |
+| WP-WEB-07 Visuele QA | ✅ Done | breakpoints + touch targets + lightbox keyboard |
+| WP-WEB-08 Release-check | ✅ Done (deels) | merge gates permis; Search Console nog owner-actie |
+| WP-WEB-09 Polish | ✅ Done | community-navbar, CLS, minor fixes |
+| WP-WEB-10 SEO discoverability | ✅ Done | JSON-LD @graph, og:locale, twitter:image, lastmod |
+| WP-WEB-11 Community-hub | ✅ Done + LIVE | 19 kaarten, honest status, productie `bef2d98` |
+| WP-WEB-12 i18n-architectuur | ✅ Done (uncommitted) | `assets/i18n/` + `tools/check_i18n.py`; 11 PASS/1 WARN |
+| WP-WEB-12A Screenshot-inventaris | ✅ Done | 84 PNG's; shortlist 16 EN + 10 NL |
+| WP-WEB-12B Architecture closure | ⏳ Bijna | architecture-doc geschreven; FINAL_REPORT + RETAKE_REQUEST open |
+| WP-WEB-13 Locale trees | ⬜ Volgende | EN+NL HTML, `_redirects`, hreflang, strict-gate |
+| WP-WEB-14 Screenshot-integratie | ⬜ | shortlisted assets naar `assets/images/products/` |
 
 ---
 
-## WP-WEB-05 — Productdekking & statuscommunicatie (P1)
+## WP-WEB-13 — Locale trees & content (volgende)
 
-**Doel:** eerlijke, complete productpresentatie voor internationale docenten.
+**Doel:** echte tweetalige site EN+NL.
 
-- Productpagina uitbreiden met **Desktop Shell** (widgets, taskbar, command palette,
-  local-first philosophy) als eigen sectie — "Available in beta".
-- **Connected** toevoegen met status "In development — authentication required".
-- **MARWANA CHAT** toevoegen met status "In development" (geen lanceringsclaims).
-- Status-taxonomie invoeren: `Available in beta` / `In development` / `Planned`.
-  Toepassen op index-kaarten én product-pagina.
-- Getting-started bijwerken met Connected/chat-vermelding waar relevant.
-- Consistentie-check: elke "beschikbare functionaliteit"-claim moet matchen met
-  wat beta.5  shippt (cross-check desktop-repo app_registry — read-only).
+- `en/` + `nl/` directories met de 7 pagina's (start: kopieën van
+  root-pagina's, daarna content-vertaling).
+- `pages.*`-secties in `en.json`/`nl.json` vullen (titles, meta,
+  secties) — grootste workstream.
+- `_redirects`: `GET / /en/ 301` (backwards compat overwogen).
+- Per-pagina: `<html lang>`, self-canonical, hreflang en+nl+x-default,
+  eigen OG/JSON-LD, `data-i18n` chrome-attrs.
+- Sitemap met hreflang-alternates; robots ongewijzigd.
+- Screenshots: WP-12A-shortlist integreren
+  (`assets/images/products/{app}/{en,nl}/`), WebP/JPEG ≤200KB,
+  tweetalige alt-teksten in catalogs.
+- `check_i18n.py --strict` als release gate.
+- Retake-handoff: `WP_WEB_12B_DESKTOP_RETAKE_REQUEST.md` nog op te
+  leveren — calendar-EN, post-fix titelbalken, gevulde Connected.
 
-**Acceptatie:** elke app in de registry is op de site terug te vinden met correcte status;
-geen "beschikbaar"-claim zonder bewijs in de build.
+**Acceptatie:** `--strict` 0 FAIL; elke route heeft EN+NL;
+geen dode switcher-links; visuele QC op beide talen.
 
-## WP-WEB-06 — SEO & vindbaarheid (P2)
+## WP-WEB-14 — Owner-acties &/community-groei
 
-**Doel:** beter vindbaar voor "mathematics teaching software", "math teacher tools",
-"interactive whiteboard math lessons" etc.
-
-- JSON-LD `SoftwareApplication` + `WebSite` structured data (naam, OS=Windows, price=0,
-  applicationCategory=EducationalApplication).
-- OG-compleetheid: `og:image:width/height/alt`, `og:locale`, `twitter:image`, `twitter:title/description`.
-- `sitemap.xml`: `lastmod` per pagina bijwerken op echte wijzigingsdata; `<changefreq>` optioneel.
-- `robots.txt`: optioneel `Host`/sitemap-verwijzing behouden; controlled crawl OK.
-- Title/description-review per pagina op zoekintentie (educator, international, English).
-- Eventueel `humans.txt` of `security.txt` (klein, gratis).
-
-**Acceptatie:** Google Rich Results Test(valid JSON-LD), sitemap schoon,
-alle pagina's unieke title+description.
-
-## WP-WEB-07 — Visuele QA & mobile (P2/P3)
-
-**Doel:** responsive bewijzen, kleine defecten fixen.
-
-- Multi-viewport screenshots: 1920×1080, 1366×768, tablet (768px), mobile (375px) —
-  per kernpagina (index, product, download).
-- Footer-linkduplicatie op download.html fixen.
-- Touch-targets ≥44px op mobile nav controleren.
-- `prefers-reduced-motion` visueel verifiëren.
-- Lightbox keyboard-toegankelijkheid (Esc werkt al — verifiëren).
-
-**Acceptatie:** geen clipping/overflow op 375px; screenshots als bewijs in docs/website/shots/.
-
-## WP-WEB-08 — Preview→Productie & lanceringschecklist (gate)
-
-**Doel:** bewuste, gecontroleerde publicatie van de volwassene site.
-
-- Owner-besluit: merge `preview/next-01` → `main` (of nieuwe release-branch).
-- Cloudflare Pages production deploy alleen met expliciete toestemming.
-- Launch-checklist: SSL, sitemap submissie via Google Search Console (free),
-  OG-image social test (Twitter/LinkedIn card validator), 404-test, downloads her-tested
-  ná eventuele versie-bump.
-- Bekend issue loggen: character set van accenten in URLs (niet van toepassing —alles ASCII).
-
-**Acceptatie:** owner sign-off + productiesite identiek aan preview + Search Console
-ingediend + OG-preview correct in socials.
-
-## WP-WEB-09+ — Internationale groei (toekomst, free-tier)
-
-- **i18n-readiness:** content hoje Engels; als NL-versie gewenst → `nl/` subdirectory +
-  `hreflang` (NL is immers een van de app-talen). Pas als traffic dat rechtvaardigt.
-- **Contentmarketing:** educator-testimonials (alleen echte), lesideeën-blog of
-  " classroom-ready math activities"-pagina — organisch SEO.
-- **Community:** GitHub Discussions activeren (free) i.p.v. alleen issues;
-  optioneel newsletter viaButtondown/Beehiiv free-tier (alleen met owner-akkoord).
-- **Analytics:** cloudflare Web Analytics (free, privacy-vriendelijk, geen cookies) —
-  Privacy-pagina dan bijwerken. Pas na owner-akkoord.
-- **Downloaden:** GitHub Releases blijft canonical; optioneel later eigen
-  downloads-pagina met checksum-verificatie-tool (client-side JS, free).
+- Search Console-verificatie + sitemap-submit (free, owner).
+- GitHub Discussions inschakelen (1 checkbox).
+- Optioneel Cloudflare Web Analytics (free, privacy-vriendelijk) —
+  alleen met owner-akkoord + privacy-pagina-update.
+- Eventueel Nederlandstalige outreach via.teacher communities (organisch).
 
 ## Niet-doen (grenzen)
 
-- Geen betaalde SEO-tools, domeinen, API's of hosting-upgrades.
+- Geen betaalde SEO/domeinen/API's/hosting.
 - Geen fabricated testimonials, user counts of partnerships.
-- Geen changes in desktop-repo vanuit website-WPs.
+- Geen desktop-repo-wijzigingen vanuit website-WPs.
 - Geen productie-deploy zonder owner-toestemming per WP.
+- `functions/` volledig buiten scope.
