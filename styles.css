@@ -215,3 +215,9 @@
 .callout .hero-actions{margin-top:18px}
 .micro-note--tight{margin-top:-10px}
 body.no-scroll{overflow:hidden}
+.plain-list{margin:14px 0 0;padding-left:18px;font-size:12.5px;color:var(--muted);line-height:1.9}
+.plain-list li::marker{color:#568dd1}
+.community-card h3{font:700 15px Manrope;margin:0 0 6px}
+.community-card--lead h3{font:700 19px Manrope;margin:17px 0 8px}
+.community-card > .status-pill{margin-top:14px}
+.community-card code{font-size:11px;background:#f0f4f9;padding:2px 6px;border-radius:5px}
