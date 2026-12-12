@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Aan de slag met MarwanaOS: installeren, eerste start, rondleiding langs de tools, taalinstellingen, updates en probleemoplossing."><meta property="og:title" content="Aan de slag met MarwanaOS"><meta property="og:description" content="Installeer MarwanaOS en leer de tools: Whiteboard, Math Studio, MarwanAI, Teacher Workspace en meer."><meta property="og:type" content="website"><meta name="twitter:card" content="summary"><meta property="og:site_name" content="MarwanaOS"><meta property="og:url" content="https://marwanaos-website.pages.dev/nl/getting-started"><meta property="og:image" content="https://marwanaos-website.pages.dev/assets/og-image.png"><link rel="canonical" href="https://marwanaos-website.pages.dev/nl/getting-started"><title>Aan de slag met MarwanaOS — Installeren &amp; rondleiding</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><script src="/script.js" defer></script>
+  <script src="/assets/i18n/i18n.js" defer></script>  <meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MarwanaOS — wiskunde-lesomgeving">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:title" content="Aan de slag met MarwanaOS">
+<meta name="twitter:description" content="Installeer MarwanaOS en leer de tools: Whiteboard, Math Studio, MarwanAI, Teacher Workspace en meer.">
+<meta name="twitter:image" content="https://marwanaos-website.pages.dev/assets/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MarwanaOS",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "EducationalApplication",
+      "description": "Een local-first desktop-lesomgeving voor wiskundedocenten: interactieve whiteboard, math studio, lestools en AI-ondersteuning.",
+      "url": "https://marwanaos-website.pages.dev/nl/getting-started",
+      "downloadUrl": "https://marwanaos-website.pages.dev/nl/download",
+      "softwareVersion": "1.0.0-beta.5",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://marwanaos-website.pages.dev/nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aan de slag",
+          "item": "https://marwanaos-website.pages.dev/nl/getting-started"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Windows SmartScreen blokkeert de installer",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verwacht voor een beta-build. Klik op Meer informatie en daarna Toch uitvoeren — maar alleen als je hebt gedownload vanaf de officiële GitHub-release. Je kunt het bestand verifiëren met de SHA-256-checksum op de downloadpagina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MarwanaOS start niet",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zorg dat je de Windows x64-build hebt. Als een vorige instantie nog draait, dwingt MarwanaOS single-instance af — sluit eerst het bestaande venster. Raadpleeg %LOCALAPPDATA%\\MarwanaOS\\logs voor details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI-functies zijn niet beschikbaar",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lokale AI vereist een compatibel lokaal model (Ollama) geconfigureerd in Instellingen → AI. Cloudproviders staan standaard uit en vereisen uitdrukkelijke opt-in plus een internetverbinding. MarwanaOS werkt volledig zonder AI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Connected toont een preview-melding",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dat is verwacht: de Connect-backend wordt nog niet publiek gehost. Alle lokale functies — whiteboard, studio, workspace — werken onafhankelijk davon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Een instelling of een bestand lijkt kapot",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MarwanaOS heeft crash-veilige configuratie-herstel. Indien nodig kun je instellingen resetten vanuit de Instellingen-app; je documenten in de whiteboards-map worden apart opgeslagen onder %LOCALAPPDATA%\\MarwanaOS."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/getting-started">
+<link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/getting-started">
+<link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/getting-started">
+</head>
+<body><a class="skip-link" href="#main">Direct naar de inhoud</a><header class="site-header"><div class="container nav-wrap"><a class="brand" href="/nl/"><span class="brand-mark">M</span><span>MarwanaOS</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Navigatie openen"><span></span><span></span></button><nav id="primary-nav" class="primary-nav" aria-label="Hoofdnavigatie"><a href="/nl/#platform">Platform</a><a href="/nl/educators">Voor docenten</a><a href="/nl/#principles">Onze aanpak</a><a href="/nl/community">Community</a><a href="/nl/download">Downloaden</a><a class="nav-cta" href="https://github.com/marwana201/MarwanaOS" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
+        <div class="lang-switch-mount" data-lang-switch data-page="getting-started"></div></div></header>
+<main id="main"><section class="page-hero"><div class="container narrow"><span class="eyebrow">AAN DE SLAG</span><h1>Van download naar<br><span class="gradient-text">je eerste les.</span></h1><p class="hero-lead">Een praktische walkthrough: installeer MarwanaOS, vind je weg op het bureaublad en leer wat elke tool doet.</p></div></section>
+<section class="section"><div class="container narrow">
+<h2>1 · Downloaden en installeren</h2>
+<ol class="steps-list">
+<li>Open de <a href="/nl/download">downloadpagina</a> en haal de Windows-installer (of de portable ZIP) op.</li>
+<li>Start de installer. Als Windows SmartScreen waarschuwt, gebruik dan <b>Meer informatie → Toch uitvoeren</b> — alleen omdat je hebt gedownload vanaf de officiële GitHub-release.</li>
+<li>Rond de setup af en start MarwanaOS vanuit het startmenu.</li>
+<li>Voor de portable ZIP: pak hem ergens uit en start <code>MarwanaOS.exe</code> — geen installatie nodig.</li>
+</ol>
+</div></section>
+<section class="section section-alt"><div class="container narrow">
+<h2>2 · Eerste start</h2>
+<p>MarwanaOS verwelkomt je met zijn eigen desktopomgeving: een geanimeerde bootssequentie, een versleepbaar bureaublad, een startmenu, taskbar, command palette, vensteroverzicht, notificatiecentrum en snelinstellingen.</p>
+<ul class="feature-list">
+<li><b>Startmenu</b> — blader door en start alle ingebouwde apps.</li>
+<li><b>Command palette</b> — snelle toetsenbordtoegang tot apps en acties.</li>
+<li><b>Taskbar</b> — draaiende apps en snelle acties, inclusief de lesassistent-knop.</li>
+<li><b>Widgets</b> — permanente bureaubladwidgets die je kunt indelen en personaliseren.</li>
+<li><b>Instellingen</b> — weergave, taal, sneltoetsen, beweging en AI-configuratie.</li>
+</ul>
+</div></section>
+<section class="section"><div class="container narrow">
+<h2>3 · Taal en weergave</h2>
+<p>MarwanaOS wordt geleverd met Engelse en Nederlandse lokalisatie. Open <b>Instellingen</b> vanuit het startmenu om van taal te wisselen, de weergave aan te passen (licht/donker), bewegingsvoorkeuren bij te stellen en sneltoetsen opnieuw te configureren.</p>
+</div></section>
+<section class="section section-alt"><div class="container narrow">
+<h2>4 · Maak kennis met de tools</h2><p class="micro-note micro-note--tight">Labels tonen beschikbaarheid: <b>beta</b> = in de huidige public beta, <b>preview</b> = in de nieuwste interne preview-build, <b>in ontwikkeling</b> = nog niet algemeen beschikbaar.</p>
+<div class="tool-grid">
+<article class="tool-card"><h3>Digitale Whiteboard <small>(beta)</small></h3><p>Het lescanvas: pagina's, zoom en pan, objectselectie met magnetische uitlijning, rich text en MathLive-formulebewerking. Lesmodus presenteert je bord fullscreen; documenten blijven bewaard na herstart.</p></article>
+<article class="tool-card"><h3>Math Studio <small>(beta)</small></h3><p>Gestructureerde werkbladen met LaTeX-segmenten, stapsgewijs vergelijkingoplossen (lineair, kwadratisch, ongelijkheden), undo/redo, autosave en PDF-export.</p></article>
+<article class="tool-card"><h3>MarwanAI <small>(in ontwikkeling)</small></h3><p>AI-ondersteuning voor wiskundige en onderwijstaken. Lokale AI via Ollama is de primaire richting; optionele cloudproviders bestaan maar staan standaard uit en vereisen uitdrukkelijke toestemming.</p></article>
+<article class="tool-card"><h3>Teacher Workspace <small>(beta)</small></h3><p>Één hub voor lesgeven: presets, een lescontroller met contextbewuste aanbevelingen, lesplanner, classroom-timer en classroom-modus.</p></article>
+<article class="tool-card"><h3>Teaching Library <small>(beta)</small></h3><p>Georganiseerde lesmaterialen met categorieën, favorieten, metadata en notities.</p></article>
+<article class="tool-card"><h3>Lesplanner <small>(beta)</small></h3><p>Plan lessen met doelstellingen, getimede fasen en notities per les.</p></article>
+<article class="tool-card"><h3>Wiskunde-animaties &amp; toolbox <small>(preview)</small></h3><p>Interactieve wiskundige animaties en een toolbox met classroom-utilities.</p></article>
+<article class="tool-card"><h3>Display Guard <small>(beta)</small></h3><p>Presentatie- en privacybescherming tijdens het delen van je scherm — bijvoorbeeld laptop-display-only-modi en schermbeveiliging.</p></article>
+<article class="tool-card"><h3>Connected <small>(in ontwikkeling)</small></h3><p>Accounts, workspaces, chat en delen. De Connect-backend wordt <b>nog niet publiek gehost</b> — Connected toont een preview-melding en alle lokale tools blijven zonder het werken.</p></article>
+<article class="tool-card"><h3>MARWANA CHAT <small>(in ontwikkeling)</small></h3><p>AI-ondersteunde chat voor lesworkflows — in actieve ontwikkeling en nog niet algemeen beschikbaar.</p></article><article class="tool-card"><h3>Utilities <small>(beta)</small></h3><p>Rekenmachine, notities, bestandsbeheer, agenda, systeemmonitor, takenbeheer, terminal en classroom-timer maken de omgeving compleet.</p></article>
+</div>
+</div></section>
+<section class="section"><div class="container narrow">
+<h2>5 · Updates</h2>
+<p>MarwanaOS bevat een ondertekende in-app-updater (Ed25519-manifest + SHA-256-verifieerde packages) met automatische backup en rollback. Wanneer een update beschikbaar is, word je daar in de app over geïnformeerd; release notes worden gepubliceerd op <a href="https://github.com/marwana201/MarwanaOS/releases" target="_blank" rel="noopener noreferrer">GitHub Releases ↗</a>.</p>
+<p class="micro-note">Handmatig controleren: vergelijk de versie in Instellingen met de nieuwste release op GitHub, of download simpelweg de nieuwste installer via de <a href="/nl/download">downloadpagina</a>.</p>
+</div></section>
+<section class="section section-alt"><div class="container narrow">
+<h2>6 · Probleemoplossing</h2>
+<div class="faq-list">
+<details><summary>Windows SmartScreen blokkeert de installer</summary><p>Verwacht voor een beta-build. Klik op <b>Meer informatie</b> en daarna <b>Toch uitvoeren</b> — maar alleen als je hebt gedownload vanaf de officiële GitHub-release. Je kunt het bestand verifiëren met de SHA-256-checksum op de <a href="/nl/download">downloadpagina</a>.</p></details>
+<details><summary>MarwanaOS start niet</summary><p>Zorg dat je de Windows x64-build hebt. Als een vorige instantie nog draait, dwingt MarwanaOS single-instance af — sluit eerst het bestaande venster. Raadpleeg <code>%LOCALAPPDATA%\MarwanaOS\logs</code> voor details.</p></details>
+<details><summary>AI-functies zijn niet beschikbaar</summary><p>Lokale AI vereist een compatibel lokaal model (Ollama) geconfigureerd in Instellingen → AI. Cloudproviders staan standaard uit en vereisen uitdrukkelijke opt-in plus een internetverbinding. MarwanaOS werkt volledig zonder AI.</p></details>
+<details><summary>Connected toont een preview-melding</summary><p>Dat is verwacht: de Connect-backend wordt nog niet publiek gehost. Alle lokale functies — whiteboard, studio, workspace — werken onafhankelijk ervan.</p></details>
+<details><summary>Een instelling of een bestand lijkt kapot</summary><p>MarwanaOS heeft crash-veilige configuratie-herstel. Indien nodig kun je instellingen resetten vanuit de Instellingen-app; je documenten in de whiteboards-map worden apart opgeslagen onder <code>%LOCALAPPDATA%\MarwanaOS</code>.</p></details>
+</div>
+<p class="micro-note">Nog steeds vastgelopen? Open een issue op <a href="https://github.com/marwana201/MarwanaOS/issues" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a> — vermeld je Windows-versie en wat je aan het doen was.</p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container footer-main"><a class="brand" href="/nl/"><span class="brand-mark">M</span><span>MarwanaOS</span></a><p>Een lesomgeving gebouwd rond wiskunde.</p><div class="footer-links"><a href="/nl/product">Product</a><a href="/nl/educators">Voor docenten</a><a href="/nl/community">Community</a><a href="/nl/download">Downloaden</a><a href="/nl/getting-started">Aan de slag</a><a href="/nl/privacy">Privacy</a><a href="mailto:MarwanaOS@outlook.com">Contact</a><a href="https://github.com/marwana201/MarwanaOS" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div><div class="container footer-bottom"><span>© <span data-year></span> MarwanaOS</span><span>Independent project · In ontwikkeling</span></div></footer></body></html>

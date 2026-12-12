@@ -1,0 +1,16 @@
+# WP-WEB-13: English is the default locale. Root pages 301 to /en/.
+# Order matters — first match wins. Locale trees are never redirected.
+/ /en/ 301
+/index.html /en/ 301
+/product /en/product 301
+/product.html /en/product 301
+/educators /en/educators 301
+/educators.html /en/educators 301
+/community /en/community 301
+/community.html /en/community 301
+/download /en/download 301
+/download.html /en/download 301
+/getting-started /en/getting-started 301
+/getting-started.html /en/getting-started 301
+/privacy /en/privacy 301
+/privacy.html /en/privacy 301

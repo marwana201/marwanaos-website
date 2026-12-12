@@ -177,6 +177,13 @@ for f in ROOT.glob("*.html"):
     else:
         stem = f.name[:-5]
         valid_targets.update({f"/{f.name}", f"/{stem}"})
+# locale trees: en/index.html -> /en/, en/product.html -> /en/product
+for loc_dir in ("en", "nl"):
+    d = ROOT / loc_dir
+    if d.is_dir():
+        for f in d.glob("*.html"):
+            stem = f.name[:-5]
+            valid_targets.add(f"/{loc_dir}/" if stem == "index" else f"/{loc_dir}/{stem}")
 bad_sitemap = []
 for loc in locs:
     path = loc.replace(BASE, "") or "/"

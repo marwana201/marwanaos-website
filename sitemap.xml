@@ -1,31 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://marwanaos-website.pages.dev/</loc>
+    <loc>https://marwanaos-website.pages.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/"/>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://marwanaos-website.pages.dev/product</loc>
+    <loc>https://marwanaos-website.pages.dev/en/product</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/product"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/product"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/product"/>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://marwanaos-website.pages.dev/educators</loc>
+    <loc>https://marwanaos-website.pages.dev/en/educators</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/educators"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/educators"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/educators"/>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://marwanaos-website.pages.dev/community</loc>
+    <loc>https://marwanaos-website.pages.dev/en/community</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/community"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/community"/>
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://marwanaos-website.pages.dev/privacy</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://marwanaos-website.pages.dev/en/download</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/download"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/download"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/download"/>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://marwanaos-website.pages.dev/download</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://marwanaos-website.pages.dev/en/getting-started</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/getting-started"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/getting-started"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/getting-started"/>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://marwanaos-website.pages.dev/getting-started</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://marwanaos-website.pages.dev/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/privacy"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/product</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/product"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/product"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/product"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/educators</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/educators"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/educators"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/educators"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/community</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/community"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/community"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/community"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/download</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/download"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/download"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/download"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/getting-started</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/getting-started"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/getting-started"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/getting-started"/>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/privacy"/>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
