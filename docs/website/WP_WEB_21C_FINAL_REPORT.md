@@ -43,15 +43,26 @@ community.html      | +forum-sectie, Share&Learn→live forum
  styles.css         | +.hero-actions.centered{justify-content:center}
 ```
 
-## Nog benodigde eigenaarshandelingen
+## Preview-release (authorized "ga verder")
 
-1. **GitHub Settings → Discussions → Categories** (~3 min):
-   - Rename `Ideas` → `Ideas & Feedback`
-   - Add `Teaching & Mathematics` (Open-ended discussion)
-   - Delete `Polls`, `Q&A`, `Show and tell`
-   - Pin discussion #1 (⋯ menu → Pin discussion)
-2．Daarna kan ik discussies #3–#6 verplaatsen via API, of owner sleept ze in de UI.
-3. Autoriseer commit → preview → productie voor de 4 staged bestanden.
+- `1e866f9` — 4 websitebestanden (community EN/NL/legacy + styles.css) → `preview/next-01`
+- `f352fec` — 4× WP_WEB_21C-rapporten → `preview/next-01`
+- Preview-validatie: `/en/community`, `/nl/community`, `/community` → 200, forum-sectie aanwezig, 2 Discussions-links/pagina, beacon intact; spot-checks `/en/`, `/en/learn/`, `/nl/lessons/`, `/en/privacy` → 200.
+
+## GitHub categoriefinalisatie (owner-adjusted)
+
+Owner voltooide categorie-instellingen;_verified via GraphQL:
+
+| # |Categorie |
+|---|---|
+| 1 | Announcements (welcome, bovenaan pagina) |
+| 2 | General (NL-welkom) |
+| 3–6 | Teaching & Mathematics (verplaatst via `updateDiscussion`) |
+| 7 | Ideas & Feedback |
+
+Polls/Q&A/Show and tell werden door owner verwijderd. Pin-status: #1 staat in Announcements en rendert bovenaan de discussielijst (Announcements-categorie wordt prominent getoond).
+
+**Productie staat nog NIET live** — wacht op afzonderlijke autorisatie.
 
 ## Beperkingen
 
