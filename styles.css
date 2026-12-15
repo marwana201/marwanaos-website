@@ -230,3 +230,6 @@ body.no-scroll{overflow:hidden}
 .lang-switch-link.is-current{background:#568DD1;color:#fff}
 @media(max-width:640px){.lang-switch-mount{margin-left:auto}}
 @media(min-width:641px) and (max-width:850px){.nav-wrap{height:auto;min-height:78px;flex-wrap:wrap;padding:12px 0;row-gap:10px}.primary-nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap;row-gap:8px}}
+
+/* WP-20B/C: utility spacing classes (replaces inline styles blocked by CSP style-src 'self') */
+.u-mt-0{margin-top:0}.u-mt-10{margin-top:10px}.u-mt-14{margin-top:14px}.u-my-18{margin:18px 0}
