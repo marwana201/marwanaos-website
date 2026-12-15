@@ -99,4 +99,158 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/privacy"/>
     <lastmod>2026-12-12</lastmod>
   </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/learn/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/learn/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/learn/start</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/start"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/start"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/start"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/learn/start</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/start"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/start"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/start"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/learn/whiteboard-basics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/whiteboard-basics"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/whiteboard-basics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/whiteboard-basics"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/learn/whiteboard-basics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/whiteboard-basics"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/whiteboard-basics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/whiteboard-basics"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/learn/visualizations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/visualizations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/visualizations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/visualizations"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/learn/visualizations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/learn/visualizations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/learn/visualizations"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/learn/visualizations"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/linear-relationships</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/linear-relationships"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/lineaire-verbanden"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/linear-relationships"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/lineaire-verbanden</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/linear-relationships"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/lineaire-verbanden"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/linear-relationships"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/solving-linear-equations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/solving-linear-equations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/lineaire-vergelijkingen-oplossen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/solving-linear-equations"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/lineaire-vergelijkingen-oplossen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/solving-linear-equations"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/lineaire-vergelijkingen-oplossen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/solving-linear-equations"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/pythagorean-theorem</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/pythagorean-theorem"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/stelling-van-pythagoras"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/pythagorean-theorem"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/stelling-van-pythagoras</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/pythagorean-theorem"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/stelling-van-pythagoras"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/pythagorean-theorem"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/angles-geometric-reasoning</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/angles-geometric-reasoning"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/hoeken-en-meetkundige-redeneren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/angles-geometric-reasoning"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/hoeken-en-meetkundige-redeneren</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/angles-geometric-reasoning"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/hoeken-en-meetkundige-redeneren"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/angles-geometric-reasoning"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/functions-and-graphs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/functions-and-graphs"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/functies-en-grafieken"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/functions-and-graphs"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/functies-en-grafieken</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/functions-and-graphs"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/functies-en-grafieken"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/functions-and-graphs"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/en/lessons/exploring-data</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/exploring-data"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/data-ontdekken"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/exploring-data"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/lessons/data-ontdekken</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/lessons/exploring-data"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/lessons/data-ontdekken"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/lessons/exploring-data"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
 </urlset>

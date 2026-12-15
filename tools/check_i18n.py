@@ -181,9 +181,13 @@ for f in ROOT.glob("*.html"):
 for loc_dir in ("en", "nl"):
     d = ROOT / loc_dir
     if d.is_dir():
-        for f in d.glob("*.html"):
-            stem = f.name[:-5]
-            valid_targets.add(f"/{loc_dir}/" if stem == "index" else f"/{loc_dir}/{stem}")
+        for f in d.rglob("*.html"):
+            parts = list(f.relative_to(d).with_suffix("").parts)
+            if parts[-1] == "index":
+                parts = parts[:-1]
+                valid_targets.add("/".join(["", loc_dir] + parts) + "/")
+            else:
+                valid_targets.add("/".join(["", loc_dir] + parts))
 bad_sitemap = []
 for loc in locs:
     path = loc.replace(BASE, "") or "/"

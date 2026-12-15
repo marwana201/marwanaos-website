@@ -1,7 +1,10 @@
 {
   "_meta": {
     "description": "Canonical route map for the bilingual site. url = public clean URL; file = source HTML (Cloudflare Pages pretty-URL). A locale directory that does not exist yet is reported as PENDING (WP-13), not an error.",
-    "locales": ["en", "nl"],
+    "locales": [
+      "en",
+      "nl"
+    ],
     "defaultLocale": "en",
     "notes": [
       "Root '/' currently serves the English pages for backward compatibility. WP-13 adds _redirects: / -> /en/ (301) once locale trees exist.",
@@ -10,12 +13,185 @@
     ]
   },
   "pages": {
-    "home":            {"en": {"url": "/en/",             "file": "en/index.html"},          "nl": {"url": "/nl/",             "file": "nl/index.html"}},
-    "product":         {"en": {"url": "/en/product",      "file": "en/product.html"},       "nl": {"url": "/nl/product",      "file": "nl/product.html"}},
-    "educators":       {"en": {"url": "/en/educators",    "file": "en/educators.html"},     "nl": {"url": "/nl/educators",    "file": "nl/educators.html"}},
-    "community":       {"en": {"url": "/en/community",    "file": "en/community.html"},     "nl": {"url": "/nl/community",    "file": "nl/community.html"}},
-    "download":        {"en": {"url": "/en/download",     "file": "en/download.html"},      "nl": {"url": "/nl/download",     "file": "nl/download.html"}},
-    "getting-started": {"en": {"url": "/en/getting-started","file": "en/getting-started.html"},"nl": {"url": "/nl/getting-started","file": "nl/getting-started.html"}},
-    "privacy":         {"en": {"url": "/en/privacy",      "file": "en/privacy.html"},       "nl": {"url": "/nl/privacy",      "file": "nl/privacy.html"}}
+    "home": {
+      "en": {
+        "url": "/en/",
+        "file": "en/index.html"
+      },
+      "nl": {
+        "url": "/nl/",
+        "file": "nl/index.html"
+      }
+    },
+    "product": {
+      "en": {
+        "url": "/en/product",
+        "file": "en/product.html"
+      },
+      "nl": {
+        "url": "/nl/product",
+        "file": "nl/product.html"
+      }
+    },
+    "educators": {
+      "en": {
+        "url": "/en/educators",
+        "file": "en/educators.html"
+      },
+      "nl": {
+        "url": "/nl/educators",
+        "file": "nl/educators.html"
+      }
+    },
+    "community": {
+      "en": {
+        "url": "/en/community",
+        "file": "en/community.html"
+      },
+      "nl": {
+        "url": "/nl/community",
+        "file": "nl/community.html"
+      }
+    },
+    "download": {
+      "en": {
+        "url": "/en/download",
+        "file": "en/download.html"
+      },
+      "nl": {
+        "url": "/nl/download",
+        "file": "nl/download.html"
+      }
+    },
+    "getting-started": {
+      "en": {
+        "url": "/en/getting-started",
+        "file": "en/getting-started.html"
+      },
+      "nl": {
+        "url": "/nl/getting-started",
+        "file": "nl/getting-started.html"
+      }
+    },
+    "privacy": {
+      "en": {
+        "url": "/en/privacy",
+        "file": "en/privacy.html"
+      },
+      "nl": {
+        "url": "/nl/privacy",
+        "file": "nl/privacy.html"
+      }
+    },
+    "learn": {
+      "en": {
+        "url": "/en/learn/",
+        "file": "en/learn/index.html"
+      },
+      "nl": {
+        "url": "/nl/learn/",
+        "file": "nl/learn/index.html"
+      }
+    },
+    "learn-start": {
+      "en": {
+        "url": "/en/learn/start",
+        "file": "en/learn/start.html"
+      },
+      "nl": {
+        "url": "/nl/learn/start",
+        "file": "nl/learn/start.html"
+      }
+    },
+    "learn-whiteboard-basics": {
+      "en": {
+        "url": "/en/learn/whiteboard-basics",
+        "file": "en/learn/whiteboard-basics.html"
+      },
+      "nl": {
+        "url": "/nl/learn/whiteboard-basics",
+        "file": "nl/learn/whiteboard-basics.html"
+      }
+    },
+    "learn-visualizations": {
+      "en": {
+        "url": "/en/learn/visualizations",
+        "file": "en/learn/visualizations.html"
+      },
+      "nl": {
+        "url": "/nl/learn/visualizations",
+        "file": "nl/learn/visualizations.html"
+      }
+    },
+    "lessons": {
+      "en": {
+        "url": "/en/lessons/",
+        "file": "en/lessons/index.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/",
+        "file": "nl/lessons/index.html"
+      }
+    },
+    "lesson-linear-relationships": {
+      "en": {
+        "url": "/en/lessons/linear-relationships",
+        "file": "en/lessons/linear-relationships.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/lineaire-verbanden",
+        "file": "nl/lessons/lineaire-verbanden.html"
+      }
+    },
+    "lesson-solving-linear-equations": {
+      "en": {
+        "url": "/en/lessons/solving-linear-equations",
+        "file": "en/lessons/solving-linear-equations.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/lineaire-vergelijkingen-oplossen",
+        "file": "nl/lessons/lineaire-vergelijkingen-oplossen.html"
+      }
+    },
+    "lesson-pythagorean-theorem": {
+      "en": {
+        "url": "/en/lessons/pythagorean-theorem",
+        "file": "en/lessons/pythagorean-theorem.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/stelling-van-pythagoras",
+        "file": "nl/lessons/stelling-van-pythagoras.html"
+      }
+    },
+    "lesson-angles-geometric-reasoning": {
+      "en": {
+        "url": "/en/lessons/angles-geometric-reasoning",
+        "file": "en/lessons/angles-geometric-reasoning.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/hoeken-en-meetkundige-redeneren",
+        "file": "nl/lessons/hoeken-en-meetkundige-redeneren.html"
+      }
+    },
+    "lesson-functions-and-graphs": {
+      "en": {
+        "url": "/en/lessons/functions-and-graphs",
+        "file": "en/lessons/functions-and-graphs.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/functies-en-grafieken",
+        "file": "nl/lessons/functies-en-grafieken.html"
+      }
+    },
+    "lesson-exploring-data": {
+      "en": {
+        "url": "/en/lessons/exploring-data",
+        "file": "en/lessons/exploring-data.html"
+      },
+      "nl": {
+        "url": "/nl/lessons/data-ontdekken",
+        "file": "nl/lessons/data-ontdekken.html"
+      }
+    }
   }
 }
