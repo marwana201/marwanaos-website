@@ -233,3 +233,4 @@ body.no-scroll{overflow:hidden}
 
 /* WP-20B/C: utility spacing classes (replaces inline styles blocked by CSP style-src 'self') */
 .u-mt-0{margin-top:0}.u-mt-10{margin-top:10px}.u-mt-14{margin-top:14px}.u-my-18{margin:18px 0}
+.hero-actions.centered{justify-content:center}
