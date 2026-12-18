@@ -68,10 +68,10 @@
         },
         {
           "@type": "Question",
-          "name": "Connected shows a preview notice",
+          "name": "Connected is slow to wake up",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That's expected: the Connect backend is not publicly hosted yet. All local features — whiteboard, studio, workspace — work independently of it."
+            "text": "That's expected: the Connect backend runs on Render's free tier and sleeps when idle — the first request can take up to a minute. All local features — whiteboard, studio, workspace — work independently of it."
           }
         },
         {
@@ -129,7 +129,7 @@
 <article class="tool-card"><h3>Lesson Planner <small>(stable)</small></h3><p>Plan lessons with objectives, timed phases and per-lesson notes.</p></article>
 <article class="tool-card"><h3>Math animations &amp; toolbox <small>(stable)</small></h3><p>Interactive mathematical animations and a toolbox of classroom utilities.</p></article>
 <article class="tool-card"><h3>Display Guard <small>(stable)</small></h3><p>Presentation and privacy protection while sharing your screen — e.g. laptop-display-only modes and screen safeguards.</p></article>
-<article class="tool-card"><h3>Connected <small>(in development)</small></h3><p>Accounts, workspaces, chat and sharing. The Connect backend is <b>not publicly hosted yet</b> — Connected shows a preview notice and all local tools keep working without it.</p></article>
+<article class="tool-card"><h3>Connected <small>(in development)</small></h3><p>Accounts, workspaces, chat and sharing. The Connect backend is hosted on Render's free tier — an idle service may take up to a minute to wake. Connected is in development; all local tools keep working without it.</p></article>
 <article class="tool-card"><h3>Utilities <small>(stable)</small></h3><p>Calculator, notes, file manager, calendar, system monitor, task manager, terminal and classroom timer round out the environment.</p></article>
 <article class="tool-card"><h3>MarwanaCraft <small>(beta)</small></h3><p>A sandbox survival game with mining, crafting and mobs. During app updates it has an update mode: your world is saved automatically and the game closes safely before files are replaced.</p></article>
 </div>
@@ -145,7 +145,7 @@
 <details><summary>Windows SmartScreen blocks the installer</summary><p>Expected for an unsigned installer. Click <b>More info</b>, then <b>Run anyway</b> — but only if you downloaded from the official GitHub release. You can verify the file with the SHA-256 checksum on the <a href="/en/download">download page</a>.</p></details>
 <details><summary>MarwanaOS won't start</summary><p>Make sure you have the Windows x64 build. If a previous instance is still running, MarwanaOS enforces single-instance — close the existing window first. Check <code>%LOCALAPPDATA%\MarwanaOS\logs</code> for details.</p></details>
 <details><summary>AI features are unavailable</summary><p>Local AI requires a compatible local model (Ollama) configured in Settings → AI. Cloud providers are off by default and need explicit opt-in plus an internet connection. MarwanaOS works fully without AI.</p></details>
-<details><summary>Connected shows a preview notice</summary><p>That's expected: the Connect backend is not publicly hosted yet. All local features — whiteboard, studio, workspace — work independently of it.</p></details>
+<details><summary>Connected is slow to wake up</summary><p>That's expected: the Connect backend runs on Render's free tier and sleeps when idle — the first request can take up to a minute. All local features — whiteboard, studio, workspace — work independently of it.</p></details>
 <details><summary>A setting or file seems broken</summary><p>MarwanaOS keeps crash-safe configuration recovery. If needed, you can reset settings from the Settings app; your documents in the whiteboards folder are stored separately under <code>%LOCALAPPDATA%\MarwanaOS</code>.</p></details>
 </div>
 <p class="micro-note">Still stuck? Open an issue on <a href="https://github.com/marwana201/MarwanaOS/issues" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a> — include your Windows version and what you were doing.</p>

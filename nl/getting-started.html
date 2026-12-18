@@ -68,10 +68,10 @@
         },
         {
           "@type": "Question",
-          "name": "Connected toont een preview-melding",
+          "name": "Connected is traag om wakker te worden",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dat is verwacht: de Connect-backend wordt nog niet publiek gehost. Alle lokale functies — whiteboard, studio, workspace — werken onafhankelijk davon."
+            "text": "Dat is verwacht: de Connect-backend draait op Render's free tier en slaapt bij inactiviteit — het eerste verzoek kan tot een minuut duren. Alle lokale functies — whiteboard, studio, workspace — werken onafhankelijk davon."
           }
         },
         {
@@ -129,7 +129,7 @@
 <article class="tool-card"><h3>Lesplanner <small>(stabiel)</small></h3><p>Plan lessen met doelstellingen, getimede fasen en notities per les.</p></article>
 <article class="tool-card"><h3>Wiskunde-animaties &amp; toolbox <small>(stabiel)</small></h3><p>Interactieve wiskundige animaties en een toolbox met classroom-utilities.</p></article>
 <article class="tool-card"><h3>Display Guard <small>(stabiel)</small></h3><p>Presentatie- en privacybescherming tijdens het delen van je scherm — bijvoorbeeld laptop-display-only-modi en schermbeveiliging.</p></article>
-<article class="tool-card"><h3>Connected <small>(in ontwikkeling)</small></h3><p>Accounts, workspaces, chat en delen. De Connect-backend wordt <b>nog niet publiek gehost</b> — Connected toont een preview-melding en alle lokale tools blijven zonder het werken.</p></article>
+<article class="tool-card"><h3>Connected <small>(in ontwikkeling)</small></h3><p>Accounts, workspaces, chat en delen. De Connect-backend wordt gehost op Render's free tier — een slapende service kan tot een minuut nodig hebben om wakker te worden. Connected is in ontwikkeling; alle lokale tools blijven zonder het werken.</p></article>
 <article class="tool-card"><h3>Utilities <small>(stabiel)</small></h3><p>Rekenmachine, notities, bestandsbeheer, agenda, systeemmonitor, takenbeheer, terminal en classroom-timer maken de omgeving compleet.</p></article>
 <article class="tool-card"><h3>MarwanaCraft <small>(bèta)</small></h3><p>Een sandbox-survivalgame met mijnen, craften en mobs. Tijdens app-updates heeft het een update-modus: je wereld wordt automatisch opgeslagen en het spel sluit veilig af voordat bestanden worden vervangen.</p></article>
 </div>
@@ -145,7 +145,7 @@
 <details><summary>Windows SmartScreen blokkeert de installer</summary><p>Verwacht voor een niet-ondertekende installer. Klik op <b>Meer informatie</b> en daarna <b>Toch uitvoeren</b> — maar alleen als je hebt gedownload vanaf de officiële GitHub-release. Je kunt het bestand verifiëren met de SHA-256-checksum op de <a href="/nl/download">downloadpagina</a>.</p></details>
 <details><summary>MarwanaOS start niet</summary><p>Zorg dat je de Windows x64-build hebt. Als een vorige instantie nog draait, dwingt MarwanaOS single-instance af — sluit eerst het bestaande venster. Raadpleeg <code>%LOCALAPPDATA%\MarwanaOS\logs</code> voor details.</p></details>
 <details><summary>AI-functies zijn niet beschikbaar</summary><p>Lokale AI vereist een compatibel lokaal model (Ollama) geconfigureerd in Instellingen → AI. Cloudproviders staan standaard uit en vereisen uitdrukkelijke opt-in plus een internetverbinding. MarwanaOS werkt volledig zonder AI.</p></details>
-<details><summary>Connected toont een preview-melding</summary><p>Dat is verwacht: de Connect-backend wordt nog niet publiek gehost. Alle lokale functies — whiteboard, studio, workspace — werken onafhankelijk ervan.</p></details>
+<details><summary>Connected is traag om wakker te worden</summary><p>Dat is verwacht: de Connect-backend draait op Render's free tier en slaapt bij inactiviteit — het eerste verzoek kan tot een minuut duren. Alle lokale functies — whiteboard, studio, workspace — werken onafhankelijk ervan.</p></details>
 <details><summary>Een instelling of een bestand lijkt kapot</summary><p>MarwanaOS heeft crash-veilige configuratie-herstel. Indien nodig kun je instellingen resetten vanuit de Instellingen-app; je documenten in de whiteboards-map worden apart opgeslagen onder <code>%LOCALAPPDATA%\MarwanaOS</code>.</p></details>
 </div>
 <p class="micro-note">Nog steeds vastgelopen? Open een issue op <a href="https://github.com/marwana201/MarwanaOS/issues" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a> — vermeld je Windows-versie en wat je aan het doen was.</p>
