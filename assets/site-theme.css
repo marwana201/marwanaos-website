@@ -1,0 +1,111 @@
+/* MarwanaOS site-wide theme layer — applies the light/dark theme to every
+   page that is not the ECLIPSE homepage (which uses assets/eclipse.css).
+   Loaded AFTER styles.css; all rules are scoped to [data-theme="dark"].
+   assets/theme.js sets documentElement.dataset.theme before first paint. */
+
+/* --- Core token overrides (mirror assets/eclipse.css dark palette) -------- */
+[data-theme="dark"]{
+  --bg:#0f1824;--paper:#16222f;--ink:#e8eef6;--muted:#9fb0c3;
+  --blue:#7fa8dd;--blue-dark:#9cc0ec;--line:#26374c;--soft:#1b2a3d;
+  --shadow:0 24px 70px rgba(0,0,0,.45);
+}
+[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+
+/* --- Header / navigation -------------------------------------------------- */
+[data-theme="dark"] .site-header{background:rgba(15,24,36,.82);border-bottom-color:rgba(38,55,76,.8)}
+[data-theme="dark"] .primary-nav{color:#8fa1b6}
+[data-theme="dark"] .primary-nav a:hover,[data-theme="dark"] .footer-links a:hover{color:var(--blue-dark)}
+[data-theme="dark"] .primary-nav .nav-cta{background:#1b2a3d;border-color:#2f4359;color:#9cc0ec}
+[data-theme="dark"] .brand-mark{background:linear-gradient(145deg,#5d8fc9,#2f5f96)}
+[data-theme="dark"] .menu-toggle span{background:var(--ink)}
+[data-theme="dark"] .primary-nav.open{background:#0c141f}
+[data-theme="dark"] .lang-switch{background:#1b2a3d;border-color:#2f4359;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+[data-theme="dark"] .lang-switch-link{color:#8fa1b6}
+[data-theme="dark"] .lang-switch-link:hover{color:#9cc0ec}
+
+/* --- Hero / headings / text ---------------------------------------------- */
+[data-theme="dark"] .eyebrow{color:#8fb0d8}
+[data-theme="dark"] .eyebrow-dot{background:#7fa8dd;box-shadow:0 0 0 5px rgba(127,168,221,.12)}
+[data-theme="dark"] .gradient-text{background:linear-gradient(100deg,#9cc0ec,#7fa8dd 60%,#b9c9de);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-theme="dark"] .hero-lead,[data-theme="dark"] .section-heading p,[data-theme="dark"] .section-lead,[data-theme="dark"] .micro-note{color:var(--muted)}
+[data-theme="dark"] .page-hero{background:linear-gradient(180deg,#131f2e 0%,var(--bg) 100%)}
+[data-theme="dark"] .hero-bottom{color:var(--muted)}
+[data-theme="dark"] .hero-line{background:#26374c}
+[data-theme="dark"] .legal-copy p{color:var(--muted)}
+[data-theme="dark"] .legal-copy h2{color:var(--ink)}
+
+/* --- Buttons --------------------------------------------------------------- */
+[data-theme="dark"] .button-primary{background:#3f6ea8;box-shadow:0 9px 22px rgba(63,110,168,.35)}
+[data-theme="dark"] .button-primary:hover{background:#356194}
+[data-theme="dark"] .button-secondary{background:#1b2a3d;border-color:#2f4359;color:#c9d6e6}
+[data-theme="dark"] .button-light{background:#e8eef6;color:#17212b}
+[data-theme="dark"] .text-link{color:#9cc0ec}
+
+/* --- Cards & surfaces ------------------------------------------------------ */
+[data-theme="dark"] .product-card,[data-theme="dark"] .educator-card,[data-theme="dark"] .community-card,[data-theme="dark"] .download-card,
+[data-theme="dark"] .compare-card,[data-theme="dark"] .tool-card,[data-theme="dark"] .eco-card,
+[data-theme="dark"] .shot-card,[data-theme="dark"] .callout,[data-theme="dark"] .detail-visual{background:var(--paper);border-color:var(--line)}
+[data-theme="dark"] .product-card p,[data-theme="dark"] .principle-list p,[data-theme="dark"] .educator-card p,[data-theme="dark"] .community-card p,
+[data-theme="dark"] .compare-card p,[data-theme="dark"] .tool-card p,[data-theme="dark"] .eco-card p,
+[data-theme="dark"] .community-card--lead p,[data-theme="dark"] .callout p{color:var(--muted)}
+[data-theme="dark"] .spec-item,[data-theme="dark"] .checksum-box,[data-theme="dark"] .ai-panel,[data-theme="dark"] .ai-input,
+[data-theme="dark"] .faq-list details,[data-theme="dark"] .board-paper{background:#101b29;border-color:#22344a}
+[data-theme="dark"] .spec-item span{color:var(--muted)}
+[data-theme="dark"] .checksum-box p,[data-theme="dark"] .faq-list details p,[data-theme="dark"] .paper-note,
+[data-theme="dark"] .ai-input{color:var(--muted)}
+[data-theme="dark"] .detail-alt{background:#131f2e}
+[data-theme="dark"] .detail-equation,[data-theme="dark"] .paper-equation,[data-theme="dark"] .detail-controls b,
+[data-theme="dark"] .slider-line b{color:#9cc0ec}
+[data-theme="dark"] .detail-controls i{background:linear-gradient(90deg,#7fa8dd 40%,#22344a 40%)}
+[data-theme="dark"] .board-equation{background:#101b29;border-color:#22344a;color:#9cc0ec}
+[data-theme="dark"] .bubble.user-bubble{background:#1b2a3d;color:#c9d6e6}
+[data-theme="dark"] .bubble.assistant-bubble{background:#22344a;color:#b9c6d6}
+[data-theme="dark"] .ai-mark{background:#1b2a3d;color:#b9a8e0}
+[data-theme="dark"] .community-icon{background:#1b2a3d;color:#9cc0ec}
+[data-theme="dark"] .community-card code{background:#101b29}
+[data-theme="dark"] .big-number{color:#7fa8dd}
+[data-theme="dark"] .shot-card figcaption span{color:var(--muted)}
+
+/* --- Sections / footer ----------------------------------------------------- */
+[data-theme="dark"] .philosophy-section{background:#131f2e}
+[data-theme="dark"] .principle-list article{border-bottom-color:#22344a}
+[data-theme="dark"] .principle-number{color:#8fb0d8}
+[data-theme="dark"] .site-footer{background:#0c141f;border-top-color:var(--line)}
+[data-theme="dark"] .footer-bottom{border-top-color:#22344a;color:var(--muted)}
+[data-theme="dark"] .footer-main p,[data-theme="dark"] .footer-links{color:var(--muted)}
+[data-theme="dark"] .lightbox{background:rgba(5,10,16,.9)}
+[data-theme="dark"] .skip-link{background:var(--paper);color:var(--ink)}
+
+/* --- Status pills ---------------------------------------------------------- */
+[data-theme="dark"] .status-pill{border-color:#33465e;color:#9fb0c3;background:rgba(255,255,255,.03)}
+[data-theme="dark"] .status-stable{background:rgba(143,208,168,.12);color:#8fd0a8;border-color:rgba(143,208,168,.32)}
+[data-theme="dark"] .status-beta{background:rgba(229,181,103,.12);color:#e5b567;border-color:rgba(229,181,103,.32)}
+[data-theme="dark"] .status-dev{background:rgba(217,138,138,.12);color:#d98a8a;border-color:rgba(217,138,138,.32)}
+[data-theme="dark"] .status-planned{background:rgba(154,168,184,.12);color:#9aa8b8;border-color:#33465e}
+
+/* --- Theme toggle (same component as the homepage) ------------------------- */
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#43546a;font-size:12px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s}
+.theme-toggle:hover{border-color:#b9cbe0;background:#f4f8fc}
+.theme-toggle .theme-icon{font-size:14px;line-height:1}
+[data-theme="dark"] .theme-toggle{background:#1b2a3d;border-color:#2f4359;color:#c9d6e6}
+[data-theme="dark"] .theme-toggle:hover{background:#22344a;border-color:#3a5270}
+.nav-theme-slot{display:flex;align-items:center;gap:10px}
+@media(max-width:640px){
+  .theme-toggle{padding:9px 11px}
+  .theme-toggle .theme-label{display:none}
+  .nav-theme-slot{margin-left:12px;flex:none}
+}
+@media(min-width:641px) and (max-width:850px){
+  .nav-theme-slot{margin-left:auto}
+}
+
+/* --- Theme-switch transition ----------------------------------------------
+   assets/eclipse.js adds .theme-switching to <html> for ~550ms on toggle.
+   Animates color properties site-wide for a smooth crossfade; removed
+   afterwards so it never interferes with hover/interaction transitions. */
+html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after{
+  transition:background-color .45s ease,color .45s ease,border-color .45s ease,box-shadow .45s ease,fill .45s ease,stroke .45s ease !important;
+}
+@media(prefers-reduced-motion:reduce){
+  html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after{transition:none !important}
+}
