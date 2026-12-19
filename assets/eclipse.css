@@ -243,3 +243,11 @@
   .shot-card img,.button,.theme-toggle{transition:none}
   html{scroll-behavior:auto}
 }
+
+/* --- Theme-switch transition (site-wide parity with site-theme.css) ------ */
+html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after{
+  transition:background-color .45s ease,color .45s ease,border-color .45s ease,box-shadow .45s ease,fill .45s ease,stroke .45s ease !important;
+}
+@media(prefers-reduced-motion:reduce){
+  html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after{transition:none !important}
+}

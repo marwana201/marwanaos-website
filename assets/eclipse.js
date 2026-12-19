@@ -1,4 +1,4 @@
-/* MarwanaOS homepage — theme toggle wiring (homepage only). */
+/* MarwanaOS — theme toggle wiring (all pages with a .theme-toggle). */
 document.addEventListener("DOMContentLoaded", () => {
   const toggle = document.querySelector(".theme-toggle");
   if (!toggle) return;
@@ -14,6 +14,8 @@ document.addEventListener("DOMContentLoaded", () => {
   toggle.addEventListener("click", () => {
     const next = root.dataset.theme === "dark" ? "light" : "dark";
     root.dataset.theme = next;
+    root.classList.add("theme-switching");
+    setTimeout(() => root.classList.remove("theme-switching"), 550);
     try { localStorage.setItem("marwanaos-theme", next); } catch (e) {}
     sync();
   });
