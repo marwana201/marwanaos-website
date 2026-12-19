@@ -33,6 +33,16 @@
         "file": "nl/product.html"
       }
     },
+    "roadmap": {
+      "en": {
+        "url": "/en/roadmap",
+        "file": "en/roadmap.html"
+      },
+      "nl": {
+        "url": "/nl/roadmap",
+        "file": "nl/roadmap.html"
+      }
+    },
     "educators": {
       "en": {
         "url": "/en/educators",

@@ -51,6 +51,13 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
+    <loc>https://marwanaos-website.pages.dev/en/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/roadmap"/>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://marwanaos-website.pages.dev/nl/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/"/>
@@ -98,6 +105,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/privacy"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/privacy"/>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://marwanaos-website.pages.dev/nl/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marwanaos-website.pages.dev/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://marwanaos-website.pages.dev/nl/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marwanaos-website.pages.dev/en/roadmap"/>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://marwanaos-website.pages.dev/en/learn/</loc>
