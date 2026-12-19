@@ -16,3 +16,7 @@ nul
 
 # Local server artifacts
 .serve/
+
+# WP working screenshots (15 MB) — not referenced by site content;
+# public screenshots live under assets/screenshots/ (tracked).
+docs/website/screenshots/
