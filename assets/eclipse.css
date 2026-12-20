@@ -254,3 +254,7 @@ html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.
 @media(prefers-reduced-motion:reduce){
   html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.theme-switching *::after{transition:none !important}
 }
+
+[data-theme="dark"] .primary-nav a:not(.nav-cta):hover{background:#22344a;color:#9cc0ec}
+[data-theme="dark"] .menu-toggle{background:#1b2a3d}
+[data-theme="dark"] .primary-nav.open{background:rgba(12,20,31,.97)}
