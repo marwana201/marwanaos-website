@@ -20,6 +20,12 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+  const siteHeader = document.querySelector(".site-header");
+  if (siteHeader) {
+    const syncHeader = () => siteHeader.classList.toggle("is-scrolled", window.scrollY > 8);
+    window.addEventListener("scroll", syncHeader, { passive: true });
+    syncHeader();
+  }
   document.querySelectorAll("[data-year]").forEach(node => {
     node.textContent = new Date().getFullYear();
   });
