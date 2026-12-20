@@ -149,6 +149,9 @@
   .hero-chip.chip-a{top:-12px;right:6px}
   .hero-chip.chip-b{bottom:-12px;left:6px}
 }
+@media(max-width:560px){
+  .hero-fig>span:last-child{white-space:normal}
+}
 
 /* --- Screenshot cards (evolved product cards) ----------------------------- */
 .shot-card{position:relative;display:block;min-height:120px;border-radius:14px;overflow:hidden;
