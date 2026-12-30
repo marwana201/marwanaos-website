@@ -1,0 +1,9284 @@
+{
+ "1920x1080 /en/index.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 161,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 161,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1920x1080 /en/product.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 459,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 459,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /en/educators.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /en/community.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 1104,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /en/download.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 223,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 244,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   }
+  ]
+ },
+ "1920x1080 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "1920x1080 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/index.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 154,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 154,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 327,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 283,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1920x1080 /nl/product.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 448,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 448,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /nl/community.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 1104,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /nl/download.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 275,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "1920x1080 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1920x1080 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 1920,
+   "clientW": 1920,
+   "innerW": 1920,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/index.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 161,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 161,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1536x864 /en/product.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 459,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 459,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /en/educators.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /en/community.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 1104,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /en/download.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 223,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 244,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   }
+  ]
+ },
+ "1536x864 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "1536x864 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/index.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 154,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 154,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 327,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 283,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1536x864 /nl/product.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 448,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 448,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /nl/community.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 1104,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /nl/download.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 275,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "1536x864 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1536x864 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 1536,
+   "clientW": 1536,
+   "innerW": 1536,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/index.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 161,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 161,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1366x768 /en/product.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 459,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 459,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /en/educators.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /en/community.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 1104,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /en/download.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 223,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 244,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 94,
+   "h": 41,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 41,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 94,
+    "h": 41
+   }
+  ]
+ },
+ "1366x768 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 163,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 163,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "1366x768 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 143,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 143,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/index.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 154,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 154,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 327,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 283,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1366x768 /nl/product.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 448,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 448,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /nl/community.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 1104,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /nl/download.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 275,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 1104,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 167,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 167,
+    "h": 63
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "1366x768 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1366x768 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 1366,
+   "clientW": 1366,
+   "innerW": 1366,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 93,
+   "h": 63,
+   "lines": 2,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 63,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 93,
+    "h": 63
+   }
+  ]
+ },
+ "1024x768 /en/index.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1024x768 /en/product.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 459,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 459,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 920,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /en/educators.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /en/community.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 920,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 920,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /en/download.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 223,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 244,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 920,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "1024x768 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/index.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 327,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 283,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "1024x768 /nl/product.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 448,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 448,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 920,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /nl/community.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 920,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 920,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /nl/download.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 275,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 920,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "1024x768 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "1024x768 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 1024,
+   "clientW": 1024,
+   "innerW": 1024,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 50,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/index.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "768x1024 /en/product.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 459,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 459,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 664,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /en/educators.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /en/community.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 664,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 664,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /en/download.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 223,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 244,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 664,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 199,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Get it on Microsoft Store ↗",
+    "w": 199,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "768x1024 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 158,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Explore on GitHub ↗",
+    "w": 158,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/index.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 327,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 283,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "768x1024 /nl/product.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 448,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 448,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 664,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /nl/community.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 664,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 664,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /nl/download.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 275,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 664,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 229,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "Download via Microsoft Store ↗",
+    "w": 229,
+    "h": 39
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "768x1024 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "768x1024 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 768,
+   "clientW": 768,
+   "innerW": 768,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 88,
+   "h": 39,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 89,
+   "visible": true
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "nav-cta",
+    "text": "GitHub ↗",
+    "w": 88,
+    "h": 39
+   }
+  ]
+ },
+ "390x844 /en/index.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "390x844 /en/product.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 300,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 300,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 300,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /en/educators.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /en/community.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 300,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 300,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /en/download.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 302,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 302,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 300,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "390x844 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/index.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 327,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 283,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "390x844 /nl/product.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 300,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 300,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 300,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /nl/community.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 300,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 300,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /nl/download.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 302,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 302,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 300,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "390x844 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "390x844 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "390x844 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 390,
+   "clientW": 390,
+   "innerW": 390,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 42,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/index.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 285,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform →",
+    "w": 198,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View the project on GitHub ↗",
+    "w": 227,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Explore ways to connect →",
+    "w": 221,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 276,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Visit MarwanaOS on GitHub ↗",
+    "w": 230,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "360x800 /en/product.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 270,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Getting started →",
+    "w": 270,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 270,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /en/educators.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Connect with the project →",
+    "w": 216,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /en/community.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Browse the lesson library",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Share project feedback ↗",
+    "w": 270,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Send feedback",
+    "w": 270,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /en/download.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get it from Microsoft Store ↗",
+    "w": 272,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "GitHub alternative downloads ↗",
+    "w": 272,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS on Microsoft Store ↗",
+    "w": 268,
+    "h": 71
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "View GitHub releases ↗",
+    "w": 190,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open the guide →",
+    "w": 270,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /en/getting-started.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/privacy.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/roadmap.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Get it on Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Explore the platform",
+    "w": 173,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Get MarwanaOS 1.0.0",
+    "w": 174,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Join the community",
+    "w": 170,
+    "h": 51
+   }
+  ]
+ },
+ "360x800 /en/learn/index.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/learn/start.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/lessons/index.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button",
+    "text": "Back to the Learning Center",
+    "w": 218,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /en/lessons/angles-geometric-reasoning.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/lessons/exploring-data.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/lessons/functions-and-graphs.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/lessons/linear-relationships.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/lessons/pythagorean-theorem.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /en/lessons/solving-linear-equations.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Explore on GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/index.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS via Microsoft Store ↗",
+    "w": 326,
+    "h": 71
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform →",
+    "w": 197,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk het project op GitHub ↗",
+    "w": 235,
+    "h": 51
+   },
+   {
+    "cls": "button button-light",
+    "text": "Ontdek manieren om te verbinden →",
+    "w": 276,
+    "h": 71
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bezoek MarwanaOS op GitHub ↗",
+    "w": 247,
+    "h": 51
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Community & feedback",
+    "w": 194,
+    "h": 51
+   }
+  ]
+ },
+ "360x800 /nl/product.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS",
+    "w": 270,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Aan de slag →",
+    "w": 270,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub ↗",
+    "w": 270,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /nl/educators.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Maak contact met het project →",
+    "w": 247,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /nl/community.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open GitHub Discussions ↗",
+    "w": 214,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk de lesbibliotheek",
+    "w": 193,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Deel projectfeedback ↗",
+    "w": 270,
+    "h": 49
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Stuur feedback",
+    "w": 270,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /nl/download.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 272,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Alternatieve downloads via GitHub ↗",
+    "w": 272,
+    "h": 73
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download via Microsoft Store ↗",
+    "w": 239,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Bekijk GitHub-releases ↗",
+    "w": 202,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Open de gids →",
+    "w": 270,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /nl/getting-started.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/privacy.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/roadmap.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "Download via Microsoft Store ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Download MarwanaOS 1.0.0 ↓",
+    "w": 237,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Ontdek het platform",
+    "w": 172,
+    "h": 51
+   },
+   {
+    "cls": "button button-primary",
+    "text": "Haal MarwanaOS 1.0.0",
+    "w": 178,
+    "h": 49
+   },
+   {
+    "cls": "button button-secondary",
+    "text": "Word lid van de community",
+    "w": 216,
+    "h": 51
+   }
+  ]
+ },
+ "360x800 /nl/learn/index.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/learn/start.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/learn/visualizations.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/learn/whiteboard-basics.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/lessons/index.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   },
+   {
+    "cls": "button",
+    "text": "Terug naar het Leercentrum",
+    "w": 217,
+    "h": 49
+   }
+  ]
+ },
+ "360x800 /nl/lessons/data-ontdekken.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/lessons/functies-en-grafieken.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/lessons/hoeken-en-meetkundige-redeneren.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/lessons/lineaire-verbanden.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/lessons/lineaire-vergelijkingen-oplossen.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ },
+ "360x800 /nl/lessons/stelling-van-pythagoras.html": {
+  "overflow": {
+   "scrollW": 360,
+   "clientW": 360,
+   "innerW": 360,
+   "hOverflow": false
+  },
+  "navcta": {
+   "text": "GitHub ↗",
+   "w": 0,
+   "h": 0,
+   "lines": 1,
+   "fontSize": "13px",
+   "whiteSpace": "normal",
+   "navH": 0,
+   "visible": false
+  },
+  "clipped": [],
+  "buttons": [
+   {
+    "cls": "menu-toggle",
+    "text": "",
+    "w": 41,
+    "h": 42
+   }
+  ]
+ }
+}
