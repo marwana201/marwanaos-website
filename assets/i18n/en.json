@@ -8,6 +8,8 @@
     "brand_aria": "MarwanaOS home",
     "menu_open": "Open navigation",
     "menu_close": "Close navigation",
+    "theme_switch_to_dark": "Switch to dark theme",
+    "theme_switch_to_light": "Switch to light theme",
     "language_label": "Language",
     "switch_to": {
       "en": "English",
