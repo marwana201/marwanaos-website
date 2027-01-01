@@ -10,7 +10,9 @@
 // Client-IP wordt als X-Forwarded-For + proxy-key doorgestuurd zodat
 // backend-rate-limits per echte bezoeker blijven werken.
 
-const ALLOWED = /^public\/share\/[A-Za-z0-9_-]{8,128}(\/content)?$/
+// WP-SHARE-26: 'gallery' is een vaste route (community-galerij-listing),
+// geen token — die regex-optie moet vóór de token-match staan.
+const ALLOWED = /^public\/share\/(?:gallery|[A-Za-z0-9_-]{8,128}(\/content)?)$/
 
 const HOP = new Set([
   'connection', 'keep-alive', 'proxy-authenticate', 'proxy-authorization',
@@ -53,9 +55,13 @@ export async function onRequestGet(context) {
     if (ip) headers['X-Forwarded-For'] = ip
   }
 
+  // Alleen de gallery-listing gebruikt query-params (limit/offset);
+  // token-paden hebben die nooit nodig.
+  const qs = p === 'public/share/gallery'
+    ? new URL(request.url).search : ''
   let upstream
   try {
-    upstream = await fetch(`${backend}/api/v1/${p}`, {
+    upstream = await fetch(`${backend}/api/v1/${p}${qs}`, {
       headers,
       // Les-content kan bij live-publicaties wijzigen — nooit cachen.
       cf: { cacheTtl: 0 },
