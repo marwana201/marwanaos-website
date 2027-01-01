@@ -1,18 +1,26 @@
 // MarwanaOS Share — /les-api/<path>  (WP-SHARE-03)
 //
 // Same-origin API-proxy voor de geproxiede lesviewer. Strikte
-// whitelist: alleen GET op paden onder public/share/ — precies wat
-// viewer.js nodig heeft (meta + content). Geen andere backend-routes
-// worden bereikbaar; geen credentials of secrets worden doorgelaten.
+// whitelist: alleen paden onder public/share/ — precies wat
+// viewer.js nodig heeft (meta, content, en sinds WP-COLLAB-D de
+// anonieme collab-session/state/ops/participants/heartbeat/leave).
+// Geen andere backend-routes worden bereikbaar; geen credentials of
+// secrets worden doorgelaten.
 //
 // Wachtwoord-beveiligde lessen: de browser stuurt X-Share-Password;
 // die header wordt selectief doorgelaten (nooit andere headers).
 // Client-IP wordt als X-Forwarded-For + proxy-key doorgestuurd zodat
 // backend-rate-limits per echte bezoeker blijven werken.
 
+const TOKEN = '[A-Za-z0-9_-]{8,128}'
 // WP-SHARE-26: 'gallery' is een vaste route (community-galerij-listing),
 // geen token — die regex-optie moet vóór de token-match staan.
-const ALLOWED = /^public\/share\/(?:gallery|[A-Za-z0-9_-]{8,128}(\/content)?)$/
+const GET_PATH = new RegExp(
+  '^public/share/(?:gallery' +
+  `|${TOKEN}(?:\\/content)?` +
+  `|${TOKEN}\\/collab\\/(?:state|operations|participants))$`)
+const POST_PATH = new RegExp(
+  `^public/share/${TOKEN}\\/collab\\/(?:session|heartbeat|leave|ops)$`)
 
 const HOP = new Set([
   'connection', 'keep-alive', 'proxy-authenticate', 'proxy-authorization',
@@ -31,8 +39,8 @@ function bad(status, msg) {
   })
 }
 
-export async function onRequestGet(context) {
-  const { request, env, params } = context
+async function proxy(request, context, method) {
+  const { env, params } = context
   const backend = String(env?.SHARE_BACKEND_URL || '').replace(/\/+$/, '')
   if (!backend) return bad(503, 'Share backend niet geconfigureerd.')
 
@@ -40,7 +48,8 @@ export async function onRequestGet(context) {
   if (Array.isArray(p)) p = p.join('/')
   p = String(p || '')
 
-  if (!ALLOWED.test(p)) return bad(404, 'Niet gevonden.')
+  const allowed = method === 'GET' ? GET_PATH : POST_PATH
+  if (!allowed.test(p)) return bad(404, 'Niet gevonden.')
 
   const headers = { 'Accept': 'application/json' }
   // Alleen het Share-wachtwoord-header doorlaten — Further headers
@@ -55,17 +64,30 @@ export async function onRequestGet(context) {
     if (ip) headers['X-Forwarded-For'] = ip
   }
 
-  // Alleen de gallery-listing gebruikt query-params (limit/offset);
-  // token-paden hebben die nooit nodig.
-  const qs = p === 'public/share/gallery'
-    ? new URL(request.url).search : ''
+  // Query-params alleen waar ze nodig zijn: gallery limit/offset,
+  // collab operations?after_seq, collab leave?session_id.
+  const u = new URL(request.url)
+  const qs = /\/(?:gallery|operations|leave)$/.test(p) ? u.search : ''
+
+  const init = { method, headers, cf: { cacheTtl: 0 } }
+  if (method === 'POST') {
+    // Alleen JSON-bodies doorlaten; content-type als application/json
+    // markeren — backend Swagger valideert daarop.
+    const ct = request.headers.get('Content-Type') || ''
+    if (!ct.includes('application/json')) {
+      return bad(415, 'Alleen JSON.')
+    }
+    headers['Content-Type'] = 'application/json'
+    try {
+      init.body = await request.text()
+    } catch {
+      return bad(400, 'Ongeldig verzoek.')
+    }
+  }
+
   let upstream
   try {
-    upstream = await fetch(`${backend}/api/v1/${p}${qs}`, {
-      headers,
-      // Les-content kan bij live-publicaties wijzigen — nooit cachen.
-      cf: { cacheTtl: 0 },
-    })
+    upstream = await fetch(`${backend}/api/v1/${p}${qs}`, init)
   } catch {
     return bad(502, 'Share backend niet bereikbaar.')
   }
@@ -80,6 +102,14 @@ export async function onRequestGet(context) {
   return new Response(upstream.body, { status: upstream.status, headers: out })
 }
 
+export function onRequestGet(context) {
+  return proxy(context.request, context, 'GET')
+}
+
+export function onRequestPost(context) {
+  return proxy(context.request, context, 'POST')
+}
+
 export function onRequest(context) {
-  return bad(405, 'Alleen GET.')
+  return bad(405, 'Alleen GET en POST.')
 }
