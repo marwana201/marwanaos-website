@@ -258,8 +258,18 @@ html.lang-enter.dir-back body{animation-name:lang-enter-back}
   to{opacity:1;transform:translateX(0);filter:blur(0)}}
 @keyframes lang-enter-back{from{opacity:0;transform:translateX(-22px);filter:blur(3px)}
   to{opacity:1;transform:translateX(0);filter:blur(0)}}
+
+/* Page navigation: calm vertical drift — distinguishes regular page
+   changes from the horizontal language-switch motion. */
+html.page-exit body{opacity:0;transform:translateY(10px);filter:blur(2px);
+  transition:opacity .18s ease-in,transform .18s ease-in,filter .18s ease-in}
+html.page-enter body{animation:page-enter .4s cubic-bezier(.22,.8,.3,1) both}
+@keyframes page-enter{from{opacity:0;transform:translateY(12px);filter:blur(3px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}}
+
 @media(prefers-reduced-motion:reduce){
-  html.lang-exit body,html.lang-enter body{transition:none!important;animation:none!important}
+  html.lang-exit body,html.lang-enter body,
+  html.page-exit body,html.page-enter body{transition:none!important;animation:none!important}
 }
 @media(min-width:641px) and (max-width:1240px){.nav-wrap{height:auto;min-height:70px;flex-wrap:wrap;padding:8px 0 12px;row-gap:8px}.nav-theme-slot{border-left:0;padding-left:0}.primary-nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap;row-gap:4px;padding-top:10px;border-top:1px solid var(--line)}.primary-nav a:not(.nav-cta){padding:7px 10px;font-size:12.5px}.primary-nav .nav-cta{margin-left:6px;padding:9px 15px}}
 
