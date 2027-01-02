@@ -245,6 +245,22 @@ body.no-scroll{overflow:hidden}
 .lang-switch-link:hover{color:#285e9a}
 .lang-switch-link.is-current{background:#568DD1;color:#fff}
 @media(max-width:640px){.lang-switch-mount{margin-left:auto}}
+
+/* Language-switch page transition (i18n.js toggles html.lang-exit/.lang-enter).
+   Forward = toward the next locale in routes order: exit drifts left,
+   the new page enters from the right; backward mirrors it. */
+html.lang-exit body{opacity:0;transform:translateX(-14px);filter:blur(2px);
+  transition:opacity .19s ease-in,transform .19s ease-in,filter .19s ease-in}
+html.lang-exit.dir-back body{transform:translateX(14px)}
+html.lang-enter body{animation:lang-enter-fwd .36s cubic-bezier(.22,.8,.3,1) both}
+html.lang-enter.dir-back body{animation-name:lang-enter-back}
+@keyframes lang-enter-fwd{from{opacity:0;transform:translateX(22px);filter:blur(3px)}
+  to{opacity:1;transform:translateX(0);filter:blur(0)}}
+@keyframes lang-enter-back{from{opacity:0;transform:translateX(-22px);filter:blur(3px)}
+  to{opacity:1;transform:translateX(0);filter:blur(0)}}
+@media(prefers-reduced-motion:reduce){
+  html.lang-exit body,html.lang-enter body{transition:none!important;animation:none!important}
+}
 @media(min-width:641px) and (max-width:1240px){.nav-wrap{height:auto;min-height:70px;flex-wrap:wrap;padding:8px 0 12px;row-gap:8px}.nav-theme-slot{border-left:0;padding-left:0}.primary-nav{order:3;flex-basis:100%;justify-content:center;flex-wrap:wrap;row-gap:4px;padding-top:10px;border-top:1px solid var(--line)}.primary-nav a:not(.nav-cta){padding:7px 10px;font-size:12.5px}.primary-nav .nav-cta{margin-left:6px;padding:9px 15px}}
 
 /* WP-20B/C: utility spacing classes (replaces inline styles blocked by CSP style-src 'self') */

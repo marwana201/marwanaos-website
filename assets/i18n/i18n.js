@@ -76,6 +76,42 @@
     return null;
   }
 
+  /* Language-switch transition: fade + directional slide out on click,
+   * matching slide-in on the next page. Flag lives in sessionStorage so
+   * a plain refresh or normal navigation never animates. */
+  var reducedMotion = window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function langDir(targetLoc) {
+    var locales = (routes && routes._meta && routes._meta.locales) || [];
+    var from = locales.indexOf(LANG), to = locales.indexOf(targetLoc);
+    if (from === -1 || to === -1 || from === to) return "fwd";
+    return to > from ? "fwd" : "back";
+  }
+
+  function onLangNavigate(e, a) {
+    if (reducedMotion || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey ||
+        e.button !== 0) return; /* let the browser handle it natively */
+    e.preventDefault();
+    var dir = langDir(a.getAttribute("hreflang") || "");
+    try { sessionStorage.setItem("mw-lang-nav", dir); } catch (err) { /* private mode */ }
+    document.documentElement.classList.add("lang-exit", "dir-" + dir);
+    setTimeout(function () { location.href = a.href; }, 190);
+  }
+
+  (function enterTransition() {
+    var dir = null;
+    try {
+      dir = sessionStorage.getItem("mw-lang-nav");
+      if (dir) sessionStorage.removeItem("mw-lang-nav");
+    } catch (err) { /* private mode */ }
+    if (!dir || reducedMotion) return;
+    document.documentElement.classList.add("lang-enter", "dir-" + dir);
+    setTimeout(function () {
+      document.documentElement.classList.remove("lang-enter", "dir-" + dir);
+    }, 480);
+  })();
+
   function renderSwitcher() {
     var mounts = document.querySelectorAll("[data-lang-switch]");
     if (!mounts.length || !routes) return;
@@ -97,6 +133,9 @@
         if (loc === LANG) a.setAttribute("aria-current", "true");
         a.textContent = loc === "en" ? "EN" : "NL";
         a.setAttribute("title", t("common.switch_to." + loc));
+        if (loc !== LANG) {
+          a.addEventListener("click", function (e) { onLangNavigate(e, a); });
+        }
         nav.appendChild(a);
         added++;
       });
