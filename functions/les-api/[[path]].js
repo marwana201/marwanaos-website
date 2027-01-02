@@ -21,6 +21,12 @@ const GET_PATH = new RegExp(
   `|${TOKEN}\\/collab\\/(?:state|operations|participants))$`)
 const POST_PATH = new RegExp(
   `^public/share/${TOKEN}\\/collab\\/(?:session|heartbeat|leave|ops)$`)
+// Opslaan in de webviewer loopt via PUT /content (optimistic
+// concurrency, base_version) — zonder deze route gaf elke save een
+// 405. PUT is bewust eng-whitelisted: alleen content, geen collab-
+// of admin-paden.
+const PUT_PATH = new RegExp(
+  `^public/share/${TOKEN}\\/content$`)
 
 const HOP = new Set([
   'connection', 'keep-alive', 'proxy-authenticate', 'proxy-authorization',
@@ -48,7 +54,8 @@ async function proxy(request, context, method) {
   if (Array.isArray(p)) p = p.join('/')
   p = String(p || '')
 
-  const allowed = method === 'GET' ? GET_PATH : POST_PATH
+  const allowed = method === 'GET' ? GET_PATH
+    : method === 'POST' ? POST_PATH : PUT_PATH
   if (!allowed.test(p)) return bad(404, 'Niet gevonden.')
 
   const headers = { 'Accept': 'application/json' }
@@ -70,7 +77,7 @@ async function proxy(request, context, method) {
   const qs = /\/(?:gallery|operations|leave)$/.test(p) ? u.search : ''
 
   const init = { method, headers, cf: { cacheTtl: 0 } }
-  if (method === 'POST') {
+  if (method === 'POST' || method === 'PUT') {
     // Alleen JSON-bodies doorlaten; content-type als application/json
     // markeren — backend Swagger valideert daarop.
     const ct = request.headers.get('Content-Type') || ''
@@ -110,6 +117,10 @@ export function onRequestPost(context) {
   return proxy(context.request, context, 'POST')
 }
 
+export function onRequestPut(context) {
+  return proxy(context.request, context, 'PUT')
+}
+
 export function onRequest(context) {
-  return bad(405, 'Alleen GET en POST.')
+  return bad(405, 'Alleen GET, POST en PUT.')
 }
