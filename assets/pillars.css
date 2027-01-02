@@ -1,0 +1,92 @@
+/* MarwanaOS — Four Interaction Pillars section.
+ * Scoped styles; uses the shared tokens from styles.css/eclipse.css.
+ * Visual demos are decorative explanations — all meaning lives in text. */
+
+.pillars-section{background:var(--soft)}
+.pillars-head{max-width:720px;margin:0 auto 46px}
+.pillars-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+
+.pillar{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 10px 35px rgba(36,68,103,.035);transition:transform .25s,box-shadow .25s}
+.pillar:hover{transform:translateY(-4px);box-shadow:0 20px 45px rgba(36,68,103,.09)}
+
+/* ---- demo stage: a quiet instrument panel, not a toy ---- */
+.pillar-stage{position:relative;height:96px;border:1px solid var(--line);border-radius:14px;background:
+  radial-gradient(120px 60px at 50% 30%,rgba(86,141,209,.08),transparent 70%),var(--bg);
+  display:grid;place-items:center;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.pillar-stage:focus-visible{outline:3px solid #7ba7dd;outline-offset:3px}
+
+/* 01 PRESS — a key that gives under the finger */
+.demo-press{position:relative;width:74px;height:30px;border-radius:9px;border:1px solid #b9c9da;
+  background:linear-gradient(180deg,#ffffff,#eef3f9);box-shadow:0 4px 0 #c4d2e2,0 8px 16px rgba(36,68,103,.14);
+  display:grid;place-items:center;font:700 11px Manrope;letter-spacing:.14em;color:#47688f;cursor:pointer;
+  transition:transform .07s ease,box-shadow .07s ease}
+.demo-press:active,.demo-press.pressed{transform:translateY(3px);box-shadow:0 1px 0 #c4d2e2,0 3px 8px rgba(36,68,103,.12)}
+.demo-press:focus-visible{outline:3px solid #7ba7dd;outline-offset:3px}
+.demo-press::after{content:"";position:absolute;inset:0;border-radius:9px;background:radial-gradient(60% 90% at 50% 0%,rgba(86,141,209,.14),transparent 70%);opacity:0;transition:opacity .12s}
+.demo-press.pressed::after{opacity:1}
+
+/* 02 SPRINGS — a bead on a hairline that settles back */
+.demo-spring-track{position:absolute;left:14%;right:14%;top:50%;height:1px;background:var(--line)}
+.demo-spring-track::before,.demo-spring-track::after{content:"";position:absolute;top:-3px;width:1px;height:7px;background:#b9c9da}
+.demo-spring-track::before{left:0}.demo-spring-track::after{right:0}
+.demo-spring-bead{position:absolute;top:50%;left:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#9cc0ec,#568dd1 70%);box-shadow:0 3px 8px rgba(49,110,175,.35);cursor:grab;touch-action:none}
+.demo-spring-bead:active{cursor:grabbing}
+.demo-spring-bead.settling{transition:transform .8s cubic-bezier(.3,1.5,.45,1)}
+
+/* 03 RUBBER BAND — a pill that stretches against soft boundaries */
+.demo-band{position:absolute;left:10%;right:10%;top:50%;height:22px;margin-top:-11px;border:1px dashed #b9c9da;border-radius:11px;background:rgba(86,141,209,.05)}
+.demo-band-pill{position:absolute;top:2px;left:calc(50% - 20px);width:40px;height:18px;border-radius:9px;
+  background:linear-gradient(180deg,#8fa8c9,#568dd1);box-shadow:0 3px 8px rgba(49,110,175,.3);cursor:grab;touch-action:none}
+.demo-band-pill.dragging{transition:none;box-shadow:0 3px 10px rgba(49,110,175,.4)}
+.demo-band-pill.settling{transition:transform .7s cubic-bezier(.3,1.6,.45,1),width .7s cubic-bezier(.3,1.6,.45,1)}
+
+/* 04 DIRECT MANIPULATION — a tile the user owns */
+.demo-chip{position:absolute;top:50%;left:50%;width:56px;height:34px;margin:-17px 0 0 -28px;border-radius:10px;
+  background:linear-gradient(160deg,#8B83D9,#6d63c4);color:#fff;display:grid;place-items:center;
+  font:700 10px Manrope;letter-spacing:.08em;box-shadow:0 6px 14px rgba(109,99,196,.35);cursor:grab;
+  border:1px solid rgba(255,255,255,.35);touch-action:none;transition:box-shadow .15s}
+.demo-chip:active{cursor:grabbing;box-shadow:0 10px 20px rgba(109,99,196,.45)}
+.demo-chip.hint::after{content:"";position:absolute;inset:-5px;border-radius:13px;border:1px dashed rgba(139,131,217,.6);animation:chip-pulse 2.2s ease-in-out 3}
+@keyframes chip-pulse{0%,100%{opacity:.9}50%{opacity:.25}}
+
+/* ---- text block ---- */
+.pillar-top{display:flex;align-items:baseline;gap:10px}
+.pillar-num{font:700 11px Manrope;color:var(--blue);letter-spacing:.08em}
+.pillar-name{font:800 17px Manrope;letter-spacing:-.2px;color:var(--ink)}
+.pillar-sub{font:700 10px Manrope;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
+.pillar p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}
+
+/* ---- closing statement ---- */
+.pillars-slogan{text-align:center;margin-top:52px}
+.pillars-slogan h2{font:800 clamp(30px,4.4vw,52px)/1.08 Manrope;letter-spacing:-2.2px;margin:0 0 12px;
+  background:linear-gradient(100deg,#568dd1,#8B83D9 55%,#68AFA7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pillars-slogan p{color:var(--muted);font-size:15px;max-width:560px;margin:0 auto}
+
+/* ---- responsive ---- */
+@media(max-width:1100px){.pillars-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+  .pillars-grid{grid-template-columns:1fr}
+  .pillar-stage{height:88px}
+}
+
+/* ---- dark theme ---- */
+[data-theme="dark"] .pillar{box-shadow:0 10px 35px rgba(0,0,0,.28)}
+[data-theme="dark"] .pillar:hover{box-shadow:0 20px 45px rgba(0,0,0,.4)}
+[data-theme="dark"] .pillar-stage{background:
+  radial-gradient(120px 60px at 50% 30%,rgba(127,168,221,.12),transparent 70%),var(--paper)}
+[data-theme="dark"] .demo-press{background:linear-gradient(180deg,#22344a,#1a2a3d);border-color:#33465e;
+  box-shadow:0 4px 0 #101c2b,0 8px 16px rgba(0,0,0,.4);color:#c9d6e6}
+[data-theme="dark"] .demo-press:active,[data-theme="dark"] .demo-press.pressed{box-shadow:0 1px 0 #101c2b,0 3px 8px rgba(0,0,0,.35)}
+[data-theme="dark"] .demo-spring-track{background:#33465e}
+[data-theme="dark"] .demo-spring-track::before,[data-theme="dark"] .demo-spring-track::after{background:#4a5f78}
+[data-theme="dark"] .demo-band{border-color:#4a5f78;background:rgba(127,168,221,.07)}
+[data-theme="dark"] .demo-chip{background:linear-gradient(160deg,#8B83D9,#5d54b8)}
+
+/* ---- reduced motion: demos become static, states still visible ---- */
+@media(prefers-reduced-motion:reduce){
+  .pillar,.pillar:hover{transform:none;transition:none}
+  .demo-chip.hint::after,.demo-chip{animation:none}
+  .demo-chip.hint::after{opacity:.5}
+  .demo-spring-bead.settling,.demo-band-pill.settling{transition:none}
+}

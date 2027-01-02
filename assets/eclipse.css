@@ -258,3 +258,24 @@ html.theme-switching,html.theme-switching *,html.theme-switching *::before,html.
 [data-theme="dark"] .primary-nav a:not(.nav-cta):hover{background:#22344a;color:#9cc0ec}
 [data-theme="dark"] .menu-toggle{background:#1b2a3d}
 [data-theme="dark"] .primary-nav.open{background:rgba(12,20,31,.97)}
+
+/* ==========================================================================
+   CALM PASS — quieter composition, clearer hierarchy (homepage only)
+   ========================================================================== */
+
+/* More breathing room between major sections */
+.section:not(.hero):not(.closing-section){padding-top:112px;padding-bottom:112px}
+@media(max-width:640px){.section:not(.hero):not(.closing-section){padding-top:72px;padding-bottom:72px}}
+
+/* Ecosystem: demote the second heading to subsection level so the section
+   has one clear h2, then render the 10 entries as a calm index — hairline
+   rows instead of ten boxed cards. */
+.eco-heading{margin:48px 0 8px}
+.eco-heading h2{font-size:clamp(20px,2.4vw,26px);letter-spacing:-.8px;margin:8px 0 4px}
+.eco-heading .section-lead{font-size:14px}
+.eco-grid{grid-template-columns:repeat(3,1fr);gap:0 48px}
+.eco-card{padding:18px 0;border:0;border-top:1px solid var(--ecl-line);border-radius:0;background:transparent;box-shadow:none}
+.eco-card h3{font-size:14px;letter-spacing:-.2px}
+.eco-card p{font-size:12.5px;line-height:1.6}
+@media(max-width:850px){.eco-grid{grid-template-columns:1fr 1fr;gap:0 32px}}
+@media(max-width:560px){.eco-grid{grid-template-columns:1fr}}
